@@ -1983,7 +1983,12 @@ test("sync apply maps Bash permissions, MCP tool approvals, and creates backups"
       allow: ["Bash(npm run check:*)", "mcp__notion__search"],
     },
   });
-  writeFileSync(join(fixture.project, ".codex/config.toml"), 'approval_policy = "never"\n');
+  writeFileSync(
+    join(fixture.project, ".codex/config.toml"),
+    ['approval_policy = "never"', "", "[mcp_servers.notion]", 'command = "notion-mcp"', ""].join(
+      "\n"
+    )
+  );
 
   const output = runCli(fixture, [
     "sync",
@@ -5004,7 +5009,10 @@ test("sync apply maps allow:mcp tools into enabled_tools array idempotently", ()
   writeJson(join(fixture.project, ".claude/settings.json"), {
     permissions: { allow: ["mcp__github__create_issue"] },
   });
-  writeFileSync(join(fixture.project, ".codex/config.toml"), "");
+  writeFileSync(
+    join(fixture.project, ".codex/config.toml"),
+    ["[mcp_servers.github]", 'command = "gh-mcp"', ""].join("\n")
+  );
 
   runCli(fixture, [
     "sync",
@@ -5039,14 +5047,17 @@ test("sync apply maps allow:mcp tools into enabled_tools array idempotently", ()
   assert.doesNotMatch(secondApply, /enabled_tools = \["create_issue", "create_issue"\]/);
 });
 
-test("sync apply maps deny:mcp tools into disabled_tools and approval_mode=deny", () => {
+test("sync apply maps deny:mcp tools into disabled_tools without an approval_mode", () => {
   const fixture = createFixture();
   mkdirSync(join(fixture.project, ".claude"), { recursive: true });
   mkdirSync(join(fixture.project, ".codex"), { recursive: true });
   writeJson(join(fixture.project, ".claude/settings.json"), {
     permissions: { deny: ["mcp__github__delete_repo"] },
   });
-  writeFileSync(join(fixture.project, ".codex/config.toml"), "");
+  writeFileSync(
+    join(fixture.project, ".codex/config.toml"),
+    ["[mcp_servers.github]", 'command = "gh-mcp"', ""].join("\n")
+  );
 
   runCli(fixture, [
     "sync",
@@ -5059,7 +5070,76 @@ test("sync apply maps deny:mcp tools into disabled_tools and approval_mode=deny"
   const config = readFileSync(join(fixture.project, ".codex/config.toml"), "utf8");
 
   assert.match(config, /disabled_tools = \["delete_repo"\]/);
-  assert.match(config, /\[mcp_servers\.github\.tools\.delete_repo\]\napproval_mode = "deny"/);
+  assert.doesNotMatch(config, /\[mcp_servers\.github\.tools\.delete_repo\]/);
+  assert.doesNotMatch(config, /approval_mode = "deny"/);
+});
+
+test("sync apply skips mcp tool permissions whose server has no codex table", () => {
+  const fixture = createFixture();
+  mkdirSync(join(fixture.project, ".claude"), { recursive: true });
+  mkdirSync(join(fixture.project, ".codex"), { recursive: true });
+  writeJson(join(fixture.project, ".claude/settings.json"), {
+    permissions: {
+      allow: ["mcp__claude_ai_Notion__search", "mcp__claude_ai_Notion"],
+      deny: ["mcp__claude_ai_Notion__delete_page"],
+    },
+  });
+  writeFileSync(join(fixture.project, ".codex/config.toml"), "");
+
+  runCli(fixture, ["sync", "--scope", "project", "--include", "permissions", "--apply"]);
+  const config = readFileSync(join(fixture.project, ".codex/config.toml"), "utf8");
+
+  assert.doesNotMatch(config, /\[mcp_servers\./);
+});
+
+test("sync apply keeps mcp tool names that are not bare TOML keys out of codex tables", () => {
+  const fixture = createFixture();
+  mkdirSync(join(fixture.project, ".claude"), { recursive: true });
+  mkdirSync(join(fixture.project, ".codex"), { recursive: true });
+  writeJson(join(fixture.project, ".claude/settings.json"), {
+    permissions: { allow: ["mcp__s__get*"], ask: ["mcp__s__a.b"] },
+  });
+  writeFileSync(
+    join(fixture.project, ".codex/config.toml"),
+    ["[mcp_servers.s]", 'command = "s-mcp"', ""].join("\n")
+  );
+
+  runCli(fixture, ["sync", "--scope", "project", "--include", "permissions", "--apply"]);
+  const config = readFileSync(join(fixture.project, ".codex/config.toml"), "utf8");
+  const tableKeys = config.match(/^\[[^\]]*\]$/gm) ?? [];
+
+  assert.deepEqual(tableKeys, ["[mcp_servers.s]"]);
+  assert.doesNotMatch(config, /_tools = /);
+});
+
+test("sync round-trips an mcp deny from claude to codex and back without losing it", () => {
+  const fixture = createFixture();
+  mkdirSync(join(fixture.project, ".claude"), { recursive: true });
+  mkdirSync(join(fixture.project, ".codex"), { recursive: true });
+  writeJson(join(fixture.project, ".claude/settings.json"), {
+    permissions: { deny: ["mcp__github__list_issues"] },
+  });
+  writeFileSync(
+    join(fixture.project, ".codex/config.toml"),
+    ["[mcp_servers.github]", 'command = "gh-mcp"', ""].join("\n")
+  );
+
+  runCli(fixture, ["sync", "--scope", "project", "--include", "permissions", "--apply"]);
+  runCli(fixture, [
+    "sync",
+    "--from",
+    "codex",
+    "--to",
+    "claude",
+    "--scope",
+    "project",
+    "--include",
+    "permissions",
+    "--apply",
+  ]);
+  const settings = JSON.parse(readFileSync(join(fixture.project, ".claude/settings.json"), "utf8"));
+
+  assert.deepEqual(settings.permissions.deny, ["mcp__github__list_issues"]);
 });
 
 test("sync apply maps ask:mcp tools to approval_mode=prompt without touching enabled/disabled arrays", () => {
@@ -5069,7 +5149,10 @@ test("sync apply maps ask:mcp tools to approval_mode=prompt without touching ena
   writeJson(join(fixture.project, ".claude/settings.json"), {
     permissions: { ask: ["mcp__github__push_files"] },
   });
-  writeFileSync(join(fixture.project, ".codex/config.toml"), "");
+  writeFileSync(
+    join(fixture.project, ".codex/config.toml"),
+    ["[mcp_servers.github]", 'command = "gh-mcp"', ""].join("\n")
+  );
 
   runCli(fixture, [
     "sync",
@@ -5084,6 +5167,71 @@ test("sync apply maps ask:mcp tools to approval_mode=prompt without touching ena
   assert.match(config, /\[mcp_servers\.github\.tools\.push_files\]\napproval_mode = "prompt"/);
   assert.doesNotMatch(config, /enabled_tools/);
   assert.doesNotMatch(config, /disabled_tools/);
+});
+
+test("sync apply keeps argument-scoped mcp permissions out of codex tool tables", () => {
+  const fixture = createFixture();
+  mkdirSync(join(fixture.project, ".claude"), { recursive: true });
+  mkdirSync(join(fixture.project, ".codex"), { recursive: true });
+  writeJson(join(fixture.project, ".claude/settings.json"), {
+    permissions: {
+      deny: ["mcp__github__create_pull_request(repo:acme*)", "mcp__github__list_issues"],
+      ask: ["mcp__github__merge_pull_request(repo:prod*)"],
+    },
+  });
+  writeFileSync(
+    join(fixture.project, ".codex/config.toml"),
+    ["[mcp_servers.github]", 'command = "gh-mcp"', ""].join("\n")
+  );
+
+  runCli(fixture, ["sync", "--scope", "project", "--include", "permissions", "--apply"]);
+  const config = readFileSync(join(fixture.project, ".codex/config.toml"), "utf8");
+  const tomlLines = config.split("\n").filter((line) => !line.startsWith("#"));
+
+  assert.ok(
+    tomlLines.every((line) => !line.includes("(")),
+    `expected no argument-scoped key or value outside comments, got:\n${config}`
+  );
+  assert.match(config, /disabled_tools = \["list_issues"\]/);
+  assert.match(config, /^approval_policy = "on-request"$/m);
+});
+
+test("sync apply keeps a line break between a grown mcp tool array and the next table", () => {
+  const fixture = createFixture();
+  mkdirSync(join(fixture.project, ".claude"), { recursive: true });
+  mkdirSync(join(fixture.project, ".codex"), { recursive: true });
+  writeJson(join(fixture.project, ".claude/settings.json"), {
+    permissions: { allow: ["mcp__github__create_issue", "mcp__github__list_issues"] },
+  });
+  writeFileSync(
+    join(fixture.project, ".codex/config.toml"),
+    ["[mcp_servers.github]", 'command = "gh-mcp"', ""].join("\n")
+  );
+
+  runCli(fixture, ["sync", "--scope", "project", "--include", "permissions", "--apply"]);
+  const config = readFileSync(join(fixture.project, ".codex/config.toml"), "utf8");
+
+  assert.match(
+    config,
+    /^enabled_tools = \["create_issue", "list_issues"\]\n\[mcp_servers\.github\.tools\.create_issue\]$/m
+  );
+});
+
+test("status labels argument-scoped mcp permissions as metadata-only", () => {
+  const fixture = createFixture();
+  mkdirSync(join(fixture.project, ".claude"), { recursive: true });
+  mkdirSync(join(fixture.project, ".codex"), { recursive: true });
+  writeJson(join(fixture.project, ".claude/settings.json"), {
+    permissions: {
+      deny: ["mcp__github__create_pull_request(repo:acme*)", "mcp__github__list_issues"],
+    },
+  });
+  writeFileSync(join(fixture.project, ".codex/config.toml"), "");
+
+  const output = runCli(fixture, ["status", "--scope", "project", "--include", "permissions"]);
+
+  assert.match(output, /\+deny:mcp__github__create_pull_request\(repo:acme\*\) \[metadata-only\]/);
+  assert.match(output, /\+deny:mcp__github__list_issues \[exact\]/);
 });
 
 test("sync apply only sets approval_policy=on-request when at least one item is in the ask bucket", () => {

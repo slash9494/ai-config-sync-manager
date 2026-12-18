@@ -2037,10 +2037,12 @@ function permissionPatchPreview(to, itemNames) {
           );
         }
       } else {
-        const approvalMode = bucket === "deny" ? "deny" : bucket === "ask" ? "prompt" : "approve";
-        changes.push(
-          `config.toml [mcp_servers.${mcp.server}.tools.${mcp.tool}] approval_mode = ${JSON.stringify(approvalMode)}`
-        );
+        if (bucket !== "deny") {
+          const approvalMode = bucket === "ask" ? "prompt" : "approve";
+          changes.push(
+            `config.toml [mcp_servers.${mcp.server}.tools.${mcp.tool}] approval_mode = ${JSON.stringify(approvalMode)}`
+          );
+        }
         if (bucket === "allow") {
           changes.push(
             `config.toml [mcp_servers.${mcp.server}] enabled_tools += ${JSON.stringify(mcp.tool)}`
@@ -5168,6 +5170,8 @@ function applyCodexMcpToolApprovals(text, itemNames) {
     const { bucket, value } = parsePermissionItem(itemName);
     const mcp = parseMcpPermission(value);
     if (!mcp) continue;
+    // A server table holding only permission keys has no transport, and codex refuses to load the config.
+    if (!hasTomlMcpServerTable(nextText, mcp.server)) continue;
 
     if (isMcpServerScopePermission(mcp)) {
       // Server-level (or wildcard tool) permission. Codex defaults to allowing all tools, so
@@ -5175,19 +5179,20 @@ function applyCodexMcpToolApprovals(text, itemNames) {
       // forbid every tool on the server.
       if (bucket === "deny") {
         nextText = setTomlMcpServerArray(nextText, mcp.server, "enabled_tools", []);
-      } else {
-        nextText = ensureTomlMcpServerTable(nextText, mcp.server);
       }
       continue;
     }
 
-    const approvalMode = bucket === "deny" ? "deny" : bucket === "ask" ? "prompt" : "approve";
-    nextText = setTomlMcpToolApproval(nextText, mcp.server, mcp.tool, approvalMode);
+    // Codex AppToolApproval has no "deny" variant and rejects the whole config, so disabled_tools alone carries deny.
+    if (bucket === "deny") {
+      nextText = appendTomlMcpServerArray(nextText, mcp.server, "disabled_tools", mcp.tool);
+      continue;
+    }
 
+    const approvalMode = bucket === "ask" ? "prompt" : "approve";
+    nextText = setTomlMcpToolApproval(nextText, mcp.server, mcp.tool, approvalMode);
     if (bucket === "allow") {
       nextText = appendTomlMcpServerArray(nextText, mcp.server, "enabled_tools", mcp.tool);
-    } else if (bucket === "deny") {
-      nextText = appendTomlMcpServerArray(nextText, mcp.server, "disabled_tools", mcp.tool);
     }
   }
 
@@ -5208,7 +5213,7 @@ function setTomlMcpServerArray(text, server, key, values) {
   }
 
   const body = match[1];
-  const keyPattern = new RegExp(`^\\s*${escapeRegExp(key)}\\s*=\\s*\\[[^\\]]*\\]\\s*$`, "m");
+  const keyPattern = new RegExp(`^[ \\t]*${escapeRegExp(key)}\\s*=\\s*\\[[^\\]]*\\][ \\t]*$`, "m");
   const nextBody = keyPattern.test(body)
     ? body.replace(keyPattern, line)
     : `${body.replace(/\s*$/, "")}\n${line}\n`;
@@ -5216,11 +5221,8 @@ function setTomlMcpServerArray(text, server, key, values) {
   return text.replace(tablePattern, `${tableLine}\n${nextBody}`);
 }
 
-function ensureTomlMcpServerTable(text, server) {
-  const tableLine = `[mcp_servers.${server}]`;
-  const tablePattern = new RegExp(`^\\[mcp_servers\\.${escapeRegExp(server)}\\]\\n`, "m");
-  if (tablePattern.test(text)) return text;
-  return `${text.replace(/\s*$/, "")}\n\n${tableLine}\n`;
+function hasTomlMcpServerTable(text, server) {
+  return new RegExp(`^\\[mcp_servers\\.${escapeRegExp(server)}\\]\\n`, "m").test(text);
 }
 
 function appendTomlMcpServerArray(text, server, key, tool) {
@@ -5242,7 +5244,7 @@ function appendTomlMcpServerArray(text, server, key, tool) {
 
   const merged = [...existing, tool];
   const line = `${key} = ${formatTomlStringArray(merged)}`;
-  const keyPattern = new RegExp(`^\\s*${escapeRegExp(key)}\\s*=\\s*\\[[^\\]]*\\]\\s*$`, "m");
+  const keyPattern = new RegExp(`^[ \\t]*${escapeRegExp(key)}\\s*=\\s*\\[[^\\]]*\\][ \\t]*$`, "m");
   const nextBody = keyPattern.test(body)
     ? body.replace(keyPattern, line)
     : `${body.replace(/\s*$/, "")}\n${line}\n`;
@@ -5278,14 +5280,16 @@ function setTomlMcpToolApproval(text, server, tool, approvalMode) {
 
 function parseMcpPermission(value) {
   const withTool = value.match(/^mcp__([^_]+(?:_[^_]+)*)__([^_].*)$/);
-  if (withTool) {
-    return { server: withTool[1].replaceAll("_", "-"), tool: withTool[2] };
-  }
   const serverOnly = value.match(/^mcp__([^_]+(?:_[^_]+)*)$/);
-  if (serverOnly) {
-    return { server: serverOnly[1].replaceAll("_", "-"), tool: null };
-  }
-  return null;
+  const match = withTool ?? serverOnly;
+  if (!match) return null;
+
+  const mcp = { server: match[1].replaceAll("_", "-"), tool: withTool ? withTool[2] : null };
+  // Codex reads these as bare TOML keys, so "(", "*" or "." would break or nest the whole config.
+  const isBareKey = (name) => /^[A-Za-z0-9_-]+$/.test(name);
+  if (!isBareKey(mcp.server)) return null;
+  if (mcp.tool !== null && mcp.tool !== "*" && !isBareKey(mcp.tool)) return null;
+  return mcp;
 }
 
 function isMcpServerScopePermission(mcp) {
