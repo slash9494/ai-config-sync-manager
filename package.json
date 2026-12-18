@@ -1,6 +1,6 @@
 {
   "name": "ai-config-sync-manager",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "private": false,
   "packageManager": "npm@11.9.0",
   "description": "OSS manager for syncing Claude and Codex developer configuration.",
