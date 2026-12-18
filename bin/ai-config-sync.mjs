@@ -47,6 +47,7 @@ const SHARED_HOOK_EVENTS = new Set([
   "SubagentStop",
   "UserPromptSubmit",
 ]);
+const CODEX_ONLY_HOOK_EVENTS = new Set(["Interrupt", "PostModelRequest", "PreModelRequest"]);
 const CODEX_PLUGIN_NAME = "ai-config-sync-manager";
 // Both hosts load SKILL.md; the lowercase spelling only ever worked on case-insensitive volumes.
 const LEGACY_SKILL_MANIFEST = "skill.md";
@@ -5451,7 +5452,7 @@ function applyCodexNativeHookMapping(text, sourceValues, itemNames) {
   }
 
   const hookLines = [];
-  const eventNames = Object.keys(merged).sort();
+  const eventNames = Object.keys(merged).filter(isCodexHookEvent).sort();
 
   for (const eventName of eventNames) {
     const groups = merged[eventName];
@@ -5487,6 +5488,10 @@ function applyCodexNativeHookMapping(text, sourceValues, itemNames) {
 
   const withFeature = setTomlTableBoolean(text, "features", "hooks", true);
   return replaceTextBlock(withFeature, "native-hooks", hookLines.join("\n"));
+}
+
+function isCodexHookEvent(name) {
+  return SHARED_HOOK_EVENTS.has(name) || CODEX_ONLY_HOOK_EVENTS.has(name);
 }
 
 function codexRulesPath(configPath) {
@@ -7524,8 +7529,8 @@ function mcpServerSignature(server) {
 function compareSettingsItems(entries, scope, area, claudePath, codexPath) {
   const claude = settingsItems("claude", area, claudePath);
   const codex = settingsItems("codex", area, codexPath);
-  let missingInCodex = settingsItemsMissingFrom(area, claude, codex);
-  let missingInClaude = settingsItemsMissingFrom(area, codex, claude);
+  let missingInCodex = settingsItemsMissingFrom(area, claude, codex, "codex");
+  let missingInClaude = settingsItemsMissingFrom(area, codex, claude, "claude");
 
   if (area === "permissions") {
     // Server-scope `allow:mcp__<server>` round-trips through Codex as a noop (Codex defaults
@@ -7555,11 +7560,12 @@ function compareSettingsItems(entries, scope, area, claudePath, codexPath) {
   });
 }
 
-function settingsItemsMissingFrom(area, sourceItems, targetItems) {
+function settingsItemsMissingFrom(area, sourceItems, targetItems, targetHost) {
   if (area === "hooks") {
-    return sourceItems.filter(
-      (name) => !targetItems.includes(name) && itemMappingQuality(area, name) !== "unsupported"
-    );
+    // Filtering by the target schema, not the shared set, lets sync delete events an older version wrongly wrote.
+    const isTargetEvent =
+      targetHost === "codex" ? isCodexHookEvent : (name) => !CODEX_ONLY_HOOK_EVENTS.has(name);
+    return sourceItems.filter((name) => !targetItems.includes(name) && isTargetEvent(name));
   }
 
   if (area !== "permissions") {

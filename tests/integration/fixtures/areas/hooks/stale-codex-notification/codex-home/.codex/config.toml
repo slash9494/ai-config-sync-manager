@@ -1,0 +1,9 @@
+[features]
+hooks = true
+
+# BEGIN ai-config-sync native-hooks
+[[hooks.Notification]]
+[[hooks.Notification.hooks]]
+type = "command"
+command = "echo notify"
+# END ai-config-sync native-hooks

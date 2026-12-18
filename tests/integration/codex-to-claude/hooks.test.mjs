@@ -6,10 +6,12 @@ import test from "node:test";
 import {
   cleanupFixture,
   createIntegrationFixture,
+  layClaudeHome,
   layCodexHome,
   layExpectedClaude,
 } from "../helpers/fixture.mjs";
 import { assertGolden } from "../helpers/golden.mjs";
+import { readClaudeSettings } from "../helpers/readers.mjs";
 import { runPlanJson, runSync } from "../helpers/run-cli.mjs";
 import { assertSourceUnchanged, snapshotTree } from "../helpers/snapshot.mjs";
 
@@ -126,5 +128,18 @@ test("codex-only PreModelRequest stays out of claude settings while PreToolUse s
     layExpectedClaude(fixture.expectedHome, specs);
     assertGolden(fixture.home, fixture.expectedHome, { ignore: GOLDEN_IGNORE });
     assertSourceUnchanged(fixture.home, beforeSnapshot);
+  });
+});
+
+test("codex to claude apply deletes a stale claude PreModelRequest and keeps claude-only Notification", () => {
+  withFixture("hooks-stale-claude-pre-model-request", (fixture) => {
+    layCodexHome(fixture.home, [{ area: "hooks", variant: "manual-pre-tool-use" }]);
+    layClaudeHome(fixture.home, [{ area: "hooks", variant: "stale-claude-pre-model-request" }]);
+
+    const result = applyHooks(fixture);
+    assert.equal(result.status, 0, `apply failed: ${result.output}`);
+
+    const { hooks } = readClaudeSettings(fixture.home);
+    assert.deepEqual(Object.keys(hooks).sort(), ["Notification", "PreToolUse"]);
   });
 });
