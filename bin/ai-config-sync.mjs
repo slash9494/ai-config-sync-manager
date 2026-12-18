@@ -33,6 +33,20 @@ const STATUS_DETAILS_RETENTION = 100;
 const BOARD_RETENTION = 100;
 // Areas the board inventories; overlays outside this set (permissions/plugins) are out of board scope.
 const BOARD_AREAS = new Set(["skills", "agents", "hooks", "mcp"]);
+// A hook can only move between hosts when both schemas define its event; strict schemas reject unknown event keys.
+const SHARED_HOOK_EVENTS = new Set([
+  "PermissionRequest",
+  "PostCompact",
+  "PostToolUse",
+  "PreCompact",
+  "PreToolUse",
+  "SessionEnd",
+  "SessionStart",
+  "Stop",
+  "SubagentStart",
+  "SubagentStop",
+  "UserPromptSubmit",
+]);
 const CODEX_PLUGIN_NAME = "ai-config-sync-manager";
 // Both hosts load SKILL.md; the lowercase spelling only ever worked on case-insensitive volumes.
 const LEGACY_SKILL_MANIFEST = "skill.md";
@@ -5462,6 +5476,9 @@ function applyCodexNativeHookMapping(text, sourceValues, itemNames) {
         if (typeof hook.statusMessage === "string") {
           hookLines.push(`statusMessage = ${JSON.stringify(hook.statusMessage)}`);
         }
+        if (hook.onFailure === "continue" || hook.onFailure === "block") {
+          hookLines.push(`onFailure = ${JSON.stringify(hook.onFailure)}`);
+        }
       }
     }
   }
@@ -7539,6 +7556,12 @@ function compareSettingsItems(entries, scope, area, claudePath, codexPath) {
 }
 
 function settingsItemsMissingFrom(area, sourceItems, targetItems) {
+  if (area === "hooks") {
+    return sourceItems.filter(
+      (name) => !targetItems.includes(name) && itemMappingQuality(area, name) !== "unsupported"
+    );
+  }
+
   if (area !== "permissions") {
     return sourceItems.filter((name) => !targetItems.includes(name));
   }
@@ -7608,7 +7631,7 @@ function itemQualities(area, items) {
 
 function itemMappingQuality(area, item) {
   if (area === "mcp" || area === "skills" || area === "agents") return "exact";
-  if (area === "hooks") return "equivalent";
+  if (area === "hooks") return SHARED_HOOK_EVENTS.has(item) ? "equivalent" : "unsupported";
   if (area !== "permissions") return "unsupported";
 
   const { bucket, value } = parsePermissionItem(item);

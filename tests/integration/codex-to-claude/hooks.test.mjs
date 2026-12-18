@@ -113,3 +113,18 @@ test("second apply is idempotent", () => {
     );
   });
 });
+
+test("codex-only PreModelRequest stays out of claude settings while PreToolUse syncs (golden)", () => {
+  withFixture("hooks-codex-only-event", (fixture) => {
+    const specs = [{ area: "hooks", variant: "codex-only-event" }];
+    layCodexHome(fixture.home, specs);
+    const beforeSnapshot = snapshotTree(fixture.home);
+
+    const result = applyHooks(fixture);
+    assert.equal(result.status, 0, `apply failed: ${result.output}`);
+
+    layExpectedClaude(fixture.expectedHome, specs);
+    assertGolden(fixture.home, fixture.expectedHome, { ignore: GOLDEN_IGNORE });
+    assertSourceUnchanged(fixture.home, beforeSnapshot);
+  });
+});
