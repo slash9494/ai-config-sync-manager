@@ -18,7 +18,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "76ec6b2d55f5",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "agentPushNotifEnabled": {
       "reason": "Claude Code client notification toggle; no Codex config equivalent.",
@@ -29,7 +29,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "f0270e4208f8",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "allowAllClaudeAiMcps": {
       "reason": "Claude Code client MCP-connector policy toggle, not an MCP server definition; no Codex config equivalent.",
@@ -40,7 +40,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "4fbc393ee032",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "askUserQuestionTimeout": {
       "reason": "Claude Code dialog idle timeout; Codex has no interactive-question timeout setting.",
@@ -51,7 +51,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "1a7f7b74ef0f",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "autoCompactEnabled": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -62,7 +62,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "88eb11f3499e",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "autoConnectIde": {
       "reason": "Claude Code IDE attach behaviour; Codex config has no IDE connection surface.",
@@ -73,7 +73,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "8da9a7326f29",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "autoInstallIdeExtension": {
       "reason": "Claude Code IDE extension installer; Codex ships no editor extension to install.",
@@ -84,7 +84,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "be7c4f6a6600",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "autoScrollEnabled": {
       "reason": "Claude Code TUI display preference; no Codex config equivalent.",
@@ -95,7 +95,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "547b4b74e33b",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "awaySummaryEnabled": {
       "reason": "Claude Code session-recap toggle. Codex tui.auto_recap is the same idea, but it is codex_nested while this key is claude_top_level, so bidirectional-equiv cannot pair them, and no sync area covers plain settings keys.",
@@ -106,7 +106,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "660d3a2e5580",
-      "recheck_after": "2026-12-11"
+      "recheck_after": "2027-03-18"
     },
     "axScreenReader": {
       "reason": "Claude Code accessibility toggle; no Codex config equivalent.",
@@ -117,7 +117,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "1765e193ccba",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "browserExternalPageTools": {
       "reason": "Managed toggle for the Claude desktop app Browser pane; Codex has no browser pane.",
@@ -128,7 +128,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "e0ca0ede5d35",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "claudeMd": {
       "reason": "Claude Code CLAUDE.md loading toggle; host-specific memory-file handling, no Codex config key.",
@@ -139,7 +139,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "c052ced890c7",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "diffTool": {
       "reason": "Claude Code diff viewer routing between IDE and terminal; Codex renders diffs in its own TUI only.",
@@ -150,7 +150,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "46a7c5b6ce56",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "disableAgentView": {
       "reason": "Claude Code TUI feature toggle; no Codex config equivalent.",
@@ -161,7 +161,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "757cc9e3944d",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "disableArtifact": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -172,7 +172,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "b2cc8112ce3b",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "disableAutoMode": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -183,7 +183,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "04090592190c",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "disableBrowserExternalNavigation": {
       "reason": "Managed toggle for the Claude desktop app Browser pane; Codex has no browser pane.",
@@ -194,7 +194,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "5f821da4fcc3",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "disableBundledSkills": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -205,7 +205,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "08486bb94674",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "disableClaudeAiConnectors": {
       "reason": "Claude Code client connector policy toggle; no Codex config equivalent.",
@@ -216,7 +216,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "26e2cd7b10e6",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "disableMobileSimulatorTools": {
       "reason": "Managed toggle for the Claude desktop app iOS Simulator pane; Codex has no simulator surface.",
@@ -227,7 +227,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "643d68c913dc",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "disableRemoteControl": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -238,7 +238,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "c69cc696e60d",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "disableSideloadFlags": {
       "reason": "Rejects Claude Code CLI sideload flags at startup; Codex has no equivalent startup flag denylist.",
@@ -249,7 +249,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "adfe9ec70e57",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "disableWorkflows": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -260,7 +260,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "420cc88404e7",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "editorMode": {
       "reason": "Claude Code TUI editor-mode preference; no Codex config equivalent.",
@@ -271,7 +271,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "fd8a2bd756ba",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "emojiCompletionEnabled": {
       "reason": "Claude Code prompt-input emoji completion; Codex TUI has no shortcode completion.",
@@ -282,7 +282,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "a1fc66dee04e",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "enableArtifact": {
       "reason": "Per-user toggle for the Claude Artifact tool; Codex has no Artifact tool.",
@@ -293,7 +293,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "7571f047184f",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "enforceAvailableModels": {
       "reason": "Claude Code client model-allowlist enforcement toggle; not the cross-host agent tier mapping.",
@@ -304,7 +304,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "0ee032653c74",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "externalEditorContext": {
       "reason": "Claude Code external-editor prefill behaviour; Codex opens the editor with the buffer only.",
@@ -315,7 +315,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "f709980b121e",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "fallbackModel": {
       "reason": "Claude Code client fallback-model preference; not the cross-host agent tier mapping.",
@@ -326,7 +326,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "c19d6aba5e99",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "fileCheckpointingEnabled": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -337,7 +337,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "e11b076e54a6",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "footerLinksRegexes": {
       "reason": "Claude Code TUI footer-link display config; no Codex config equivalent.",
@@ -348,7 +348,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "4c386886a2ef",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "forceLoginGatewayUrl": {
       "reason": "Pins the Claude Code login gateway URL; Codex authenticates against ChatGPT and has no gateway screen.",
@@ -359,7 +359,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "6ca80cf323b5",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "gcpAuthRefresh": {
       "reason": "Claude Code GCP auth-refresh toggle; no Codex config equivalent.",
@@ -370,7 +370,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "7e8c0cae6fe8",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "inputNeededNotifEnabled": {
       "reason": "Claude Code client notification toggle; no Codex config equivalent.",
@@ -381,7 +381,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "f12a73382a23",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "managedMcpServers": {
       "reason": "Claude Desktop managed MCP-server policy delivery, not user MCP config synced by this tool; no Codex config equivalent.",
@@ -392,7 +392,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "25e8467fb566",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "permissionExplainerEnabled": {
       "reason": "Claude Code permission-prompt explanation shortcut; Codex approval prompts have no explainer.",
@@ -403,7 +403,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "181d8a4145bf",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "pluginSuggestionMarketplaces": {
       "reason": "Claude Code client plugin-suggestion source list; no Codex config equivalent.",
@@ -414,7 +414,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "30de623e64be",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "policyHelper": {
       "reason": "Claude Code client policy-helper config; no Codex config equivalent.",
@@ -425,7 +425,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "66fb2ce9b8eb",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "preferredNotifChannel": {
       "reason": "Claude Code client notification-channel preference; no Codex config equivalent.",
@@ -436,7 +436,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "f512cff83bf2",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "processWrapper": {
       "reason": "Corporate launcher prefixed to Claude Code background processes; Codex has no process wrapper setting.",
@@ -447,7 +447,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "3f664a471fae",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "remoteControlAtStartup": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -458,7 +458,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "3587129d6f77",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "requireCoworkFullVmSandbox": {
       "reason": "Managed macOS VM isolation for Claude tools; Codex sandbox_mode selects what is writable, not where the process runs, so the two are not substitutable.",
@@ -469,7 +469,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "9cbc6a2cbf94",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "requiredMaximumVersion": {
       "reason": "Claude Code client version gate; no Codex config equivalent.",
@@ -480,7 +480,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "ce03bb0f7a98",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "requiredMinimumVersion": {
       "reason": "Claude Code client version gate; no Codex config equivalent.",
@@ -491,7 +491,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "3c4a03e2e307",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "respondToBashCommands": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -502,7 +502,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "0f9e40fe764e",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "skillListingBudgetFraction": {
       "reason": "Claude skill-listing budget as a fraction of the running model's context window. Codex gained a counterpart in the 2026-08-21 drift (SkillsConfig.max_context_tokens) but it is an absolute token cap, so the pair encodes different policies (model-adaptive vs fixed cap), not different units; unmapped.",
@@ -513,7 +513,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "c4c7f16527ed",
-      "recheck_after": "2026-11-22"
+      "recheck_after": "2027-03-18"
     },
     "skillListingMaxDescChars": {
       "reason": "Claude Code client skill-listing sizing knob; no Codex config equivalent. Renamed from maxSkillDescriptionChars in CLI 2.1.219 with identical description, default and type.",
@@ -524,7 +524,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "51eee94a53b0",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "sshConfigs": {
       "reason": "Claude Desktop managed SSH-connection setting; no Codex config equivalent.",
@@ -535,7 +535,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "2125459a3378",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "sshHostAllowlist": {
       "reason": "Claude Desktop managed SSH host allowlist; no Codex config equivalent.",
@@ -546,7 +546,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "537e0b6d00d9",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "syntaxHighlightingDisabled": {
       "reason": "Claude Code TUI display preference; no Codex config equivalent.",
@@ -557,7 +557,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "55fd1ac79f3e",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "theme": {
       "reason": "Claude Code TUI color-theme preference; no Codex config equivalent.",
@@ -568,7 +568,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "3444a606410f",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "verbose": {
       "reason": "Claude Code TUI verbosity preference; no Codex config equivalent.",
@@ -579,7 +579,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "c985dca794dd",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "vimInsertModeRemaps": {
       "reason": "Claude Code vim INSERT-mode two-key escape remaps; the Codex vim keymap has no INSERT-mode remap table.",
@@ -590,7 +590,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "ed1c1408243f",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     },
     "voice": {
       "reason": "Claude Code voice-dictation setting; no Codex config equivalent.",
@@ -601,7 +601,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "b0bb3d1b6050",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "wheelScrollAccelerationEnabled": {
       "reason": "Claude Code TUI scroll preference; no Codex config equivalent.",
@@ -612,7 +612,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "07b597ec57a0",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "workflowKeywordTriggerEnabled": {
       "reason": "Claude Code client feature toggle; no Codex config equivalent.",
@@ -623,7 +623,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "551deed90063",
-      "recheck_after": "2026-10-09"
+      "recheck_after": "2027-03-18"
     },
     "workflowSizeGuideline": {
       "reason": "Advisory agent count for Claude-authored dynamic workflows; Codex has no workflow authoring surface.",
@@ -634,7 +634,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "c45d72b1ab5e",
-      "recheck_after": "2026-10-31"
+      "recheck_after": "2027-03-18"
     }
   },
   "claude_nested": {},
@@ -659,7 +659,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "d6aada59d140",
-      "recheck_after": "2026-11-22"
+      "recheck_after": "2027-06-16"
     },
     "browser_use": {
       "reason": "Codex per-origin browser-tool policy; Claude's nearest keys (browserExternalPageTools, disableBrowserExternalNavigation) are managed-only on/off switches for the desktop Browser pane, so a per-origin capability grant has no faithful target.",
@@ -683,6 +683,17 @@
       "schema_desc_hash": "91c248620068",
       "recheck_after": "2027-04-03"
     },
+    "code_mode": {
+      "reason": "Codex Code Mode session settings; Claude has no Code Mode runtime.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "16c122c5828b",
+      "recheck_after": "2027-06-16"
+    },
     "computer_use": {
       "reason": "Codex OS-level app-control policy (macOS bundle ids, Windows executables); Claude Code has no computer-control configuration surface.",
       "decided_in": "#56",
@@ -694,6 +705,17 @@
       "schema_desc_hash": "e3b0c44298fc",
       "recheck_after": "2027-02-27"
     },
+    "daybreak": {
+      "reason": "Codex Daybreak preference for new threads; no Claude equivalent.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "622fed56da7d",
+      "recheck_after": "2027-06-16"
+    },
     "desktop": {
       "reason": "Opaque desktop runtime object (additionalProperties:true); Codex itself does not track its inner shape.",
       "decided_in": "#5",
@@ -703,7 +725,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "35a8bd4e9cf8",
-      "recheck_after": "2026-11-22"
+      "recheck_after": "2027-06-16"
     },
     "goals": {
       "reason": "Codex goal-tracking host feature; Claude /goal is a session feature with no settings-level budget knob.",
@@ -725,7 +747,18 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "40b9b46a9b43",
-      "recheck_after": "2026-11-22"
+      "recheck_after": "2027-06-16"
+    },
+    "include_environment_context_time": {
+      "reason": "Codex toggle for date/timezone in environment context; Claude injects the date itself with no setting.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "8fa9d07cd555",
+      "recheck_after": "2027-06-16"
     },
     "mcp_enterprise_managed_auth": {
       "reason": "Codex MCP enterprise-managed auth (EMA) IdP; ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
@@ -758,7 +791,7 @@
         "codex_to_claude": "drop"
       },
       "schema_desc_hash": "e84e31a3dbdf",
-      "recheck_after": "2026-11-22"
+      "recheck_after": "2027-06-16"
     },
     "model_post_turn_compact_threshold_percent": {
       "reason": "Codex turn-end compaction threshold; Claude autoCompactEnabled is an on/off toggle (already dropped) with no threshold key.",
@@ -782,6 +815,17 @@
       "schema_desc_hash": "b353f165db70",
       "recheck_after": "2027-01-02"
     },
+    "responses": {
+      "reason": "Codex model-response processing mode; Claude has no equivalent setting.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "8fcd8636d75d",
+      "recheck_after": "2027-06-16"
+    },
     "responses_api_metadata": {
       "reason": "Codex product-owned Responses API request metadata; Claude has no equivalent request-tagging setting.",
       "decided_in": "#53",
@@ -793,6 +837,17 @@
       "schema_desc_hash": "209e1c38acb0",
       "recheck_after": "2027-02-22"
     },
+    "rollout_trace": {
+      "reason": "Codex local rollout trace capture limits; Claude has no rollout trace recorder.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "44a31a79b1ed",
+      "recheck_after": "2027-06-16"
+    },
     "thread_unload_delay_secs": {
       "reason": "Codex app-server thread unload delay; Claude has no session-lifetime setting.",
       "decided_in": "#60",
@@ -801,7 +856,7 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "08a755fedb26",
+      "schema_desc_hash": "99fd2b1d3cc7",
       "recheck_after": "2027-03-11"
     }
   },
@@ -894,6 +949,17 @@
       "schema_desc_hash": "f4ad99a262b5",
       "recheck_after": "2027-03-11"
     },
+    "AppToolConfig.approvals_reviewer": {
+      "reason": "Codex per-app-tool approval reviewer (Guardian); Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "b57f60a8971d",
+      "recheck_after": "2027-06-16"
+    },
     "AppsDefaultConfig.default_tools_approval_mode": {
       "reason": "Codex Apps host-only tool approval default; Claude permission mapping has no Apps scope. Same family as apps_mcp_product_sku.",
       "decided_in": "#24",
@@ -904,6 +970,27 @@
       },
       "schema_desc_hash": "b748ea36aa10",
       "recheck_after": "2027-01-02"
+    },
+    "AsyncCompactionConfigToml.enabled": {
+      "reason": "Codex background context compaction tuning; Claude autoCompactEnabled is an on/off toggle with no threshold or async mode.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "AsyncCompactionConfigToml.model_async_compact_threshold_percent": {
+      "reason": "Codex background context compaction tuning; Claude autoCompactEnabled is an on/off toggle with no threshold or async mode.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "8d6ed96fecec",
+      "recheck_after": "2027-06-16"
     },
     "AutoReviewToml.circuit_break_action": {
       "reason": "Codex Guardian auto-review setting; Claude has no equivalent second-model review pass over tool calls.",
@@ -938,27 +1025,16 @@
       "schema_desc_hash": "7dcd430ae525",
       "recheck_after": "2027-04-03"
     },
-    "AutoReviewToml.experimental_policy_template": {
+    "AutoReviewToml.timeout_ms": {
       "reason": "Codex Guardian auto-review setting; Claude has no equivalent second-model review pass over tool calls.",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "b2522bf0392b",
-      "recheck_after": "2027-04-03"
-    },
-    "AutoReviewToml.extra_policy": {
-      "reason": "Codex Guardian auto-review setting; Claude has no equivalent second-model review pass over tool calls.",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
-      "direction": {
-        "claude_to_codex": "drop",
-        "codex_to_claude": "drop"
-      },
-      "schema_desc_hash": "c59716e2b7bb",
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "edba49ebcb25",
+      "recheck_after": "2027-06-16"
     },
     "AwsAuthRefreshConfig.args": {
       "reason": "Codex AWS model-provider credential refresh command; Claude has no provider auth-refresh hook in settings.",
@@ -993,38 +1069,136 @@
       "schema_desc_hash": "c310729c33d0",
       "recheck_after": "2027-02-22"
     },
-    "AwsCredentialExportConfig.args": {
-      "reason": "Codex AWS model-provider credential export command; Claude has no provider auth hook in settings.",
-      "decided_in": "#64",
-      "decided_at": "2026-09-20",
+    "AwsSigV4Config.access_key_id": {
+      "reason": "Codex network MITM AWS SigV4 credential injection for sandboxed commands; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "170c8d491a89",
-      "recheck_after": "2027-03-19"
+      "recheck_after": "2027-06-16"
     },
-    "AwsCredentialExportConfig.command": {
-      "reason": "Codex AWS model-provider credential export command; Claude has no provider auth hook in settings.",
-      "decided_in": "#64",
-      "decided_at": "2026-09-20",
+    "AwsSigV4Config.max_body_bytes": {
+      "reason": "Codex network MITM AWS SigV4 credential injection for sandboxed commands; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "cef969aed715",
-      "recheck_after": "2027-03-19"
+      "recheck_after": "2027-06-16"
     },
-    "AwsCredentialExportConfig.timeout_ms": {
-      "reason": "Codex AWS model-provider credential export command; Claude has no provider auth hook in settings.",
-      "decided_in": "#64",
-      "decided_at": "2026-09-20",
+    "AwsSigV4Config.placeholder_access_key_id": {
+      "reason": "Codex network MITM AWS SigV4 credential injection for sandboxed commands; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "7837424c5feb",
-      "recheck_after": "2027-03-19"
+      "schema_desc_hash": "ab9ef44b58b4",
+      "recheck_after": "2027-06-16"
+    },
+    "AwsSigV4Config.port": {
+      "reason": "Codex network MITM AWS SigV4 credential injection for sandboxed commands; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "AwsSigV4Config.region": {
+      "reason": "Codex network MITM AWS SigV4 credential injection for sandboxed commands; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "AwsSigV4Config.secret_access_key": {
+      "reason": "Codex network MITM AWS SigV4 credential injection for sandboxed commands; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "AwsSigV4Config.service": {
+      "reason": "Codex network MITM AWS SigV4 credential injection for sandboxed commands; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "AwsSigV4Config.session_token": {
+      "reason": "Codex network MITM AWS SigV4 credential injection for sandboxed commands; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "BodySecretReplacement.placeholder": {
+      "reason": "Codex network MITM request-body secret substitution; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "BodySecretReplacement.secret": {
+      "reason": "Codex network MITM request-body secret substitution; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "BodySecretSubstitutionConfig.max_body_bytes": {
+      "reason": "Codex network MITM request-body secret substitution; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "BodySecretSubstitutionConfig.port": {
+      "reason": "Codex network MITM request-body secret substitution; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "BodySecretSubstitutionConfig.replacements": {
+      "reason": "Codex network MITM request-body secret substitution; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "BrowserUseConfigToml.allow_history_access": {
       "reason": "Codex per-origin browser-tool policy; Claude's nearest keys (browserExternalPageTools, disableBrowserExternalNavigation) are managed-only on/off switches for the desktop Browser pane, so a per-origin capability grant has no faithful target.",
@@ -1172,6 +1346,17 @@
       },
       "recheck_after": "2027-01-29"
     },
+    "CodeModeToml.heartbeat_interval_s": {
+      "reason": "Codex Code Mode gRPC session tuning; Claude has no Code Mode runtime.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "b58c0f7be882",
+      "recheck_after": "2027-06-16"
+    },
     "ComputerUseConfigToml.default_app_access": {
       "reason": "Codex OS-level app-control policy (macOS bundle ids, Windows executables); Claude Code has no computer-control configuration surface.",
       "decided_in": "#56",
@@ -1282,6 +1467,16 @@
       },
       "recheck_after": "2027-04-03"
     },
+    "ConfigProfile.features.agent_message_board_mcp": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.analytics_plan_history": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#65",
@@ -1291,6 +1486,16 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-04-03"
+    },
+    "ConfigProfile.features.api_key_cyber_access_programs": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.api_key_model_discovery": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1302,6 +1507,16 @@
       },
       "recheck_after": "2027-03-19"
     },
+    "ConfigProfile.features.app_server_websocket_compression": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.apply_patch_preserve_line_endings": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#53",
@@ -1311,6 +1526,36 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-02-22"
+    },
+    "ConfigProfile.features.apps_early_resource_discovery": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.async_compaction": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.async_compaction_root_only": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.background_paginated_rollout_migration": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1332,6 +1577,76 @@
       },
       "recheck_after": "2027-03-11"
     },
+    "ConfigProfile.features.browser_annotation_api": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.catalog_apps_instructions": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.cli_daybreak": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.cli_resume_account_check": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.code_mode_all_tools_schema": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.code_mode_host_grpc": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.code_mode_host_output_truncation": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.code_mode_interrupt": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#53",
@@ -1341,6 +1656,26 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-02-22"
+    },
+    "ConfigProfile.features.code_mode_mcp_result_dedup": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.code_mode_only_strict_3p_tools": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.code_mode_prewarm": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1352,6 +1687,36 @@
       },
       "recheck_after": "2027-03-11"
     },
+    "ConfigProfile.features.code_mode_schema_composition": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.code_mode_tool_description_first": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.code_mode_tool_search": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.codex_apps_mcp_2026_07_28": {
       "reason": "Codex per-profile feature toggle gating MCP protocol negotiation for hosted apps, not an MCP server definition; Claude has no per-profile feature flag table.",
       "decided_in": "#64",
@@ -1362,6 +1727,26 @@
       },
       "recheck_after": "2027-03-19"
     },
+    "ConfigProfile.features.command_sessions_world_state": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.compact_filesystem_context": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.compaction_image_budget": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#56",
@@ -1371,6 +1756,36 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-02-27"
+    },
+    "ConfigProfile.features.compress_skill_paths": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.config_tools": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.connector_tool_result_passthrough": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.content_item_kinds": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1392,6 +1807,26 @@
       },
       "recheck_after": "2027-03-11"
     },
+    "ConfigProfile.features.credential_masking": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.critical_path_timing": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.cwd_relative_turn_diffs": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#53",
@@ -1411,6 +1846,76 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-04-03"
+    },
+    "ConfigProfile.features.daemon_updates": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.daybreak_program_propagation": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.defer_async_user_messaging": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.defer_current_time_tool": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.defer_environment_context": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.defer_goal_tools": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.defer_image_generation": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.defer_mailbox_preemption": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1432,6 +1937,56 @@
       },
       "recheck_after": "2027-02-11"
     },
+    "ConfigProfile.features.executor_capability_discovery_v2": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.file_backed_tool_audio": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.gateway_setup_wizard": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.gcp_setup_wizard": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.guardian_audio_transcription": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.guardian_conversation_history_tools": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#65",
@@ -1441,6 +1996,16 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-04-03"
+    },
+    "ConfigProfile.features.guardian_denial_reconsideration": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.guardian_enhanced_node_repl_transcripts": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1462,6 +2027,46 @@
       },
       "recheck_after": "2027-02-27"
     },
+    "ConfigProfile.features.guardian_include_additional_context": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.guardian_native_action_framing": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.guardian_native_multi_agent_history": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.guardian_nested_approval_context": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.guardian_node_repl_transcript_images": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#53",
@@ -1471,6 +2076,16 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-02-22"
+    },
+    "ConfigProfile.features.guardian_recorded_items": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.guardian_reuse_parent_compaction": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1491,6 +2106,56 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-04-03"
+    },
+    "ConfigProfile.features.guardian_trust_orchestrator_connectors": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.guardianv2_decisions_comparison": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.guardianv3": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.hide_model_catalog_in_context": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.image_generation_animation": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.image_resize_notice": {
       "reason": "Codex host feature toggle for the image-resize notice; Claude has no equivalent switch.",
@@ -1532,6 +2197,56 @@
       },
       "recheck_after": "2027-02-27"
     },
+    "ConfigProfile.features.in_app_voice": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.incremental_exec_tools": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.incremental_tools": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.incremental_tools_legacy": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.incremental_tools_legacy_gcp": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.instant_interrupt": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#65",
@@ -1541,6 +2256,16 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-04-03"
+    },
+    "ConfigProfile.features.interrupt_on_cancel": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.local_thread_store_shared_compression": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1552,6 +2277,36 @@
       },
       "recheck_after": "2027-03-11"
     },
+    "ConfigProfile.features.login_shell_package_path": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.mcp_connection_sharing": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.mcp_lazy_stdio_startup": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.mcp_oauth_refresh_coordination": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#60",
@@ -1561,6 +2316,86 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-03-11"
+    },
+    "ConfigProfile.features.mcp_refresh_reason_telemetry": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.mcp_shared_repl_cwd": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.mcp_tool_list_changed": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.model_catalog_in_context": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.model_catalog_lookup": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.multi_agent_v2_dynamic_tools": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.multi_env_copy_file": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.multi_environment_mcp": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.nonfatal_clock_read_errors": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1582,6 +2417,76 @@
       },
       "recheck_after": "2027-03-11"
     },
+    "ConfigProfile.features.omit_skill_descriptions": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.omit_tool_namespace_descriptions": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.output_token_replay": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.per_environment_context": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.pets": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.pets_creation": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.plugin_discovery_prefetch": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.powershell_shell_version": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#60",
@@ -1591,6 +2496,16 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-03-11"
+    },
+    "ConfigProfile.features.prediction_preserve_parent_tools": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.prefer_mxc": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1612,6 +2527,16 @@
       },
       "recheck_after": "2027-02-22"
     },
+    "ConfigProfile.features.realtime_frames_local": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.reasoning_effort_override": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#60",
@@ -1632,6 +2557,16 @@
       },
       "recheck_after": "2027-02-11"
     },
+    "ConfigProfile.features.restored_history_prewarm": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.retain_client_developer_messages": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#53",
@@ -1641,6 +2576,36 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-02-22"
+    },
+    "ConfigProfile.features.retain_client_tool_outputs": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.runtime_agent_instances": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.safe_image_decoder": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.send_async_message": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1672,6 +2637,26 @@
       },
       "recheck_after": "2027-02-27"
     },
+    "ConfigProfile.features.simplified_selection_hints": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.skill_catalog_deltas": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.skip_host_skill_discovery": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#60",
@@ -1692,6 +2677,26 @@
       },
       "recheck_after": "2027-03-11"
     },
+    "ConfigProfile.features.stable_environment_tools": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.statsig_gates": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.step_model_switching": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#60",
@@ -1701,6 +2706,36 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-03-11"
+    },
+    "ConfigProfile.features.subagent_default_context_limits": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.subagent_thread_environments": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.suppress_model_change_announcements": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.system_proxy_fallback": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1732,6 +2767,56 @@
       },
       "recheck_after": "2027-02-27"
     },
+    "ConfigProfile.features.tui_dots": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.tui_extensions_statusline": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.tui_multi_backend": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.tui_workspace": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.ultrafast_mode": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.unbounded_connection_retries": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#53",
@@ -1762,6 +2847,16 @@
       },
       "recheck_after": "2027-02-22"
     },
+    "ConfigProfile.features.untrusted_as_tool_output": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.use_xaa": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
       "decided_in": "#65",
@@ -1772,6 +2867,16 @@
       },
       "recheck_after": "2027-04-03"
     },
+    "ConfigProfile.features.utc_environment_date": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ConfigProfile.features.view_image": {
       "reason": "Codex host feature toggle for the view-image tool; Claude exposes no settings key for it.",
       "decided_in": "#50",
@@ -1781,6 +2886,26 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-02-11"
+    },
+    "ConfigProfile.features.wake_on_agent_messages": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ConfigProfile.features.web_search_indexed_default": {
+      "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "ConfigProfile.features.windows_sandbox_service": {
       "reason": "Codex per-profile feature toggle; Claude has no per-profile feature flag table.",
@@ -1812,6 +2937,16 @@
       },
       "recheck_after": "2027-03-11"
     },
+    "ConfigProfile.include_environment_context_time": {
+      "reason": "Codex per-profile override of a Codex-only top-level setting; Claude has no config profiles.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "ContextManagementConfigToml.experimental_mode": {
       "reason": "Codex experimental context-management selector; Claude autoCompactEnabled is a stable on/off auto-compact switch, not an experimental mode.",
       "decided_in": "#60",
@@ -1822,6 +2957,39 @@
       },
       "schema_desc_hash": "3d5b41a077a8",
       "recheck_after": "2027-03-11"
+    },
+    "CredentialExportConfig.args": {
+      "reason": "Codex model-provider credential export command (renamed from AwsCredentialExportConfig); Claude provider auth is env/apiKeyHelper based and not a sync area.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "170c8d491a89",
+      "recheck_after": "2027-06-16"
+    },
+    "CredentialExportConfig.command": {
+      "reason": "Codex model-provider credential export command (renamed from AwsCredentialExportConfig); Claude provider auth is env/apiKeyHelper based and not a sync area.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "cef969aed715",
+      "recheck_after": "2027-06-16"
+    },
+    "CredentialExportConfig.timeout_ms": {
+      "reason": "Codex model-provider credential export command (renamed from AwsCredentialExportConfig); Claude provider auth is env/apiKeyHelper based and not a sync area.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "7837424c5feb",
+      "recheck_after": "2027-06-16"
     },
     "CredentialProviderConfig.auth": {
       "reason": "Codex network-proxy credential injection rule; Claude settings.json has no proxy configuration (proxying is env-driven via HTTPS_PROXY).",
@@ -1925,16 +3093,6 @@
       },
       "recheck_after": "2027-01-02"
     },
-    "CurrentTimeReminderConfigToml.reminder_interval_model_requests": {
-      "reason": "Codex-internal current-time reminder injection; no Claude equivalent.",
-      "decided_in": "#24",
-      "decided_at": "2026-07-02",
-      "direction": {
-        "claude_to_codex": "drop",
-        "codex_to_claude": "drop"
-      },
-      "recheck_after": "2027-01-02"
-    },
     "CurrentTimeReminderConfigToml.reminder_interval_seconds": {
       "reason": "Codex time-reminder host feature; same family as CurrentTimeReminderConfigToml.enabled (already allowlisted). No Claude equivalent.",
       "decided_in": "#31",
@@ -1966,75 +3124,98 @@
       },
       "recheck_after": "2027-04-03"
     },
-    "GatewayOAuthConfig.authorization_url": {
-      "reason": "Codex model-provider gateway OAuth credentials; Claude has no provider auth settings (same ground as AwsAuthRefreshConfig).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "GatewayOAuthSettings.authorization_url": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "recheck_after": "2027-06-16"
     },
-    "GatewayOAuthConfig.client_id": {
-      "reason": "Codex model-provider gateway OAuth credentials; Claude has no provider auth settings (same ground as AwsAuthRefreshConfig).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "GatewayOAuthSettings.client_id": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "recheck_after": "2027-06-16"
     },
-    "GatewayOAuthConfig.delivery": {
-      "reason": "Codex model-provider gateway OAuth credentials; Claude has no provider auth settings (same ground as AwsAuthRefreshConfig).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "GatewayOAuthSettings.credentials_store": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "029ee6963ef6",
+      "recheck_after": "2027-06-16"
     },
-    "GatewayOAuthConfig.redirect_port": {
-      "reason": "Codex model-provider gateway OAuth credentials; Claude has no provider auth settings (same ground as AwsAuthRefreshConfig).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "GatewayOAuthSettings.delivery": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "7b3e137869c9",
+      "recheck_after": "2027-06-16"
     },
-    "GatewayOAuthConfig.resource": {
-      "reason": "Codex model-provider gateway OAuth credentials; Claude has no provider auth settings (same ground as AwsAuthRefreshConfig).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "GatewayOAuthSettings.device_authorization_url": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "6c792eefea11",
+      "recheck_after": "2027-06-16"
     },
-    "GatewayOAuthConfig.scopes": {
-      "reason": "Codex model-provider gateway OAuth credentials; Claude has no provider auth settings (same ground as AwsAuthRefreshConfig).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "GatewayOAuthSettings.redirect_port": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "recheck_after": "2027-06-16"
     },
-    "GatewayOAuthConfig.token_url": {
-      "reason": "Codex model-provider gateway OAuth credentials; Claude has no provider auth settings (same ground as AwsAuthRefreshConfig).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "GatewayOAuthSettings.resource": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "recheck_after": "2027-06-16"
+    },
+    "GatewayOAuthSettings.scopes": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "GatewayOAuthSettings.token_url": {
+      "reason": "Codex model-provider gateway OAuth (renamed from GatewayOAuthConfig); Claude has no provider auth settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
     },
     "GoalsToml.max_goal_token_budget": {
       "reason": "Codex goal-tracking host feature; Claude /goal is a session feature with no settings-level budget knob.",
@@ -2046,6 +3227,92 @@
       },
       "schema_desc_hash": "764ae7af7df0",
       "recheck_after": "2027-02-22"
+    },
+    "GuardianElasticSectionConfigToml.max_section_entry_tokens": {
+      "reason": "Codex Guardian review prompt budgeting; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianElasticSectionConfigToml.max_total_section_tokens": {
+      "reason": "Codex Guardian review prompt budgeting; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "3ab04033ccd9",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianElasticSectionConfigToml.min_total_section_tokens": {
+      "reason": "Codex Guardian review prompt budgeting; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianElasticSectionConfigToml.nested_tool_names": {
+      "reason": "Codex Guardian review prompt budgeting; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "ee63f956f48b",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV2ConfigToml.async_classifier_conversation_token_limit": {
+      "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "54dbc923639a",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV2ConfigToml.async_classifier_mode": {
+      "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "91ff90aad335",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV2ConfigToml.async_elastic_budgeting": {
+      "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "01c29d86871e",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV2ConfigToml.async_elastic_sections": {
+      "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "f385c5df3a8f",
+      "recheck_after": "2027-06-16"
     },
     "GuardianV2ConfigToml.classifier_instructions": {
       "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
@@ -2169,6 +3436,28 @@
       },
       "recheck_after": "2027-02-22"
     },
+    "GuardianV2ConfigToml.sync_elastic_budgeting": {
+      "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "d4e4afa6421d",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV2ConfigToml.sync_elastic_sections": {
+      "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "0fb0c904cc4c",
+      "recheck_after": "2027-06-16"
+    },
     "GuardianV2ConfigToml.thread_context": {
       "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
       "decided_in": "#60",
@@ -2189,6 +3478,17 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-02-22"
+    },
+    "GuardianV2ConfigToml.transcript_mode": {
+      "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "fbcb8461a9b7",
+      "recheck_after": "2027-06-16"
     },
     "GuardianV2ReviewScopeConfigToml.computer_use_only": {
       "reason": "Codex Guardian v2 review-classifier settings; Claude has no equivalent second-model review pass over tool calls.",
@@ -2283,6 +3583,166 @@
       },
       "recheck_after": "2027-02-22"
     },
+    "GuardianV3ConfigToml.enabled": {
+      "reason": "Codex Guardian v3 review settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3ConfigToml.housekeeper": {
+      "reason": "Codex Guardian v3 review settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3ConfigToml.max_instruction_tokens": {
+      "reason": "Codex Guardian v3 review settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "f1a4477c7ac9",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3ConfigToml.message_board_in_memory": {
+      "reason": "Codex Guardian v3 review settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "744c82943e61",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3ConfigToml.reviewer": {
+      "reason": "Codex Guardian v3 review settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3ConfigToml.shadow_board_limit_mib": {
+      "reason": "Codex Guardian v3 review settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "e06c80a893df",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3ConfigToml.shadow_enabled": {
+      "reason": "Codex Guardian v3 review settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "7d3c6d6602ba",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3HousekeeperConfigToml.batch_limit": {
+      "reason": "Codex Guardian v3 housekeeper routing settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "312758618405",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3HousekeeperConfigToml.batch_timeout_ms": {
+      "reason": "Codex Guardian v3 housekeeper routing settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "384cee5a7a15",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3HousekeeperConfigToml.routing_instructions": {
+      "reason": "Codex Guardian v3 housekeeper routing settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "a4c62d40cadd",
+      "recheck_after": "2027-06-16"
+    },
+    "GuardianV3ReviewerConfigToml.retrieval_instructions": {
+      "reason": "Codex Guardian v3 reviewer retrieval settings; Claude has no second-model review pass over tool calls.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "43b83d5de239",
+      "recheck_after": "2027-06-16"
+    },
+    "HookStateToml.trusted_content_hash": {
+      "reason": "Codex plugin hook trust record written by Codex itself; Claude keeps hook trust outside settings.json, so copying it would be meaningless.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "8689d352d95e",
+      "recheck_after": "2027-06-16"
+    },
+    "HooksToml.PostModelRequest": {
+      "reason": "Codex-only hook event with no Claude counterpart; the hooks area moves only events both hosts define, so this event is never written to Claude settings.json.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "HooksToml.PreModelRequest": {
+      "reason": "Codex-only hook event with no Claude counterpart; the hooks area moves only events both hosts define, so this event is never written to Claude settings.json.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "MarketplaceConfig.auto_update": {
+      "reason": "Codex plugin marketplace auto-update; ai-config-sync does not sync marketplace registrations between hosts.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "71af8d781456",
+      "recheck_after": "2027-06-16"
+    },
     "McpEnterpriseManagedAuthConfig.idp": {
       "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
       "decided_in": "#65",
@@ -2302,8 +3762,19 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "89a3086de86d",
+      "schema_desc_hash": "310fb209d05c",
       "recheck_after": "2027-04-03"
+    },
+    "McpServerIdpOAuthConfig.client_secret": {
+      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "075ec8de9897",
+      "recheck_after": "2027-06-16"
     },
     "McpServerIdpOAuthConfig.issuer": {
       "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
@@ -2315,6 +3786,17 @@
       },
       "schema_desc_hash": "3e175f39a706",
       "recheck_after": "2027-04-03"
+    },
+    "McpServerIdpOAuthConfig.token_endpoint_auth_method": {
+      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "132b8094afde",
+      "recheck_after": "2027-06-16"
     },
     "McpServerOAuthConfig.authorization_server_issuer": {
       "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
@@ -2360,6 +3842,17 @@
       "schema_desc_hash": "95d894be66bc",
       "recheck_after": "2027-04-03"
     },
+    "McpServerOAuthConfig.token_endpoint_auth_method": {
+      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "132b8094afde",
+      "recheck_after": "2027-06-16"
+    },
     "McpServerToolConfig.output_token_limit": {
       "reason": "Codex per-tool output token budget; Claude MCP server entries have no per-tool budget and MAX_MCP_OUTPUT_TOKENS is a global env var.",
       "decided_in": "#60",
@@ -2371,6 +3864,17 @@
       "schema_desc_hash": "58941eebfce8",
       "recheck_after": "2027-03-11"
     },
+    "MemoriesToml.consolidation_service_tier": {
+      "reason": "Codex host-level memory pipeline setting; Claude memory is a per-agent frontmatter field with no pipeline to tune.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "6a6edcd83e03",
+      "recheck_after": "2027-06-16"
+    },
     "MemoriesToml.dual_write": {
       "reason": "Codex host-level memory pipeline switch; Claude memory is a per-agent frontmatter field with no pipeline version to select.",
       "decided_in": "#64",
@@ -2379,7 +3883,7 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "f28018ea36e4",
+      "schema_desc_hash": "68dca04971d9",
       "recheck_after": "2027-03-19"
     },
     "MemoriesToml.version": {
@@ -2390,7 +3894,7 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "2ecc651a396a",
+      "schema_desc_hash": "4800e715961a",
       "recheck_after": "2027-03-19"
     },
     "ModelProviderAwsAuthInfo.auth_refresh": {
@@ -2415,6 +3919,61 @@
       "schema_desc_hash": "66460b85a161",
       "recheck_after": "2027-03-19"
     },
+    "ModelProviderCapabilities.cyber_access_programs": {
+      "reason": "Codex custom model-provider capability override; Claude settings have no model provider table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "e1bd54abe91c",
+      "recheck_after": "2027-06-16"
+    },
+    "ModelProviderCapabilities.external_web_access": {
+      "reason": "Codex custom model-provider capability override; Claude settings have no model provider table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "48e963e248f5",
+      "recheck_after": "2027-06-16"
+    },
+    "ModelProviderCapabilities.remote_compaction": {
+      "reason": "Codex custom model-provider capability override; Claude settings have no model provider table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "51f315a0bc6d",
+      "recheck_after": "2027-06-16"
+    },
+    "ModelProviderInfo.capabilities": {
+      "reason": "Codex model-provider connection setting; Claude settings have no model provider table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "420526244863",
+      "recheck_after": "2027-06-16"
+    },
+    "ModelProviderInfo.credential_file": {
+      "reason": "Codex model-provider connection setting; Claude settings have no model provider table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "a1787e25d27d",
+      "recheck_after": "2027-06-16"
+    },
     "ModelProviderInfo.gateway_oauth": {
       "reason": "Codex model-provider gateway OAuth credentials; Claude has no provider auth settings (same ground as AwsAuthRefreshConfig).",
       "decided_in": "#65",
@@ -2423,8 +3982,19 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "23f178cdc234",
+      "schema_desc_hash": "3ecaea2ba2aa",
       "recheck_after": "2027-04-03"
+    },
+    "ModelProviderInfo.location": {
+      "reason": "Codex model-provider connection setting; Claude settings have no model provider table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "e487b990286f",
+      "recheck_after": "2027-06-16"
     },
     "ModelProviderInfo.model_catalog_url": {
       "reason": "Codex model-provider catalog endpoint; Claude settings have no model provider table.",
@@ -2434,8 +4004,19 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "540b40066d99",
+      "schema_desc_hash": "9973a86b5777",
       "recheck_after": "2027-04-03"
+    },
+    "ModelProviderInfo.project_id": {
+      "reason": "Codex model-provider connection setting; Claude settings have no model provider table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "697c7ec41b89",
+      "recheck_after": "2027-06-16"
     },
     "ModelProviderInfo.supports_standalone_web_search": {
       "reason": "Declares a Codex model provider capability; Claude exposes WebSearch as a tool, not a per-provider capability flag.",
@@ -2448,6 +4029,17 @@
       "schema_desc_hash": "28df2bc50448",
       "recheck_after": "2027-01-29"
     },
+    "ModelProviderInfo.usage_url": {
+      "reason": "Codex model-provider connection setting; Claude settings have no model provider table.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "90ab9f4a0e08",
+      "recheck_after": "2027-06-16"
+    },
     "MultiAgentV2ConfigToml.disable_direct_message": {
       "reason": "Codex multi-agent v2 runtime setting; Claude subagents have no message board or direct-message tool config.",
       "decided_in": "#65",
@@ -2456,8 +4048,30 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "748ad8261da8",
+      "schema_desc_hash": "3c7aefc42cfc",
       "recheck_after": "2027-04-03"
+    },
+    "MultiAgentV2ConfigToml.disable_native_tools": {
+      "reason": "Codex multi-agent v2 runtime setting; Claude subagents have no message board or spawn-tool surface config.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "de6d4aaa96a8",
+      "recheck_after": "2027-06-16"
+    },
+    "MultiAgentV2ConfigToml.expose_spawn_agent_environment_ids": {
+      "reason": "Codex multi-agent v2 runtime setting; Claude subagents have no message board or spawn-tool surface config.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "6812343cdd3d",
+      "recheck_after": "2027-06-16"
     },
     "MultiAgentV2ConfigToml.expose_spawn_agent_model_overrides": {
       "reason": "Codex multi-agent v2 spawn-tool surface control; Claude has no multi-agent v2 backend. Same family as multi_agent_mode_hint_text.",
@@ -2470,6 +4084,28 @@
       "schema_desc_hash": "d87382920b90",
       "recheck_after": "2027-01-25"
     },
+    "MultiAgentV2ConfigToml.expose_spawn_agent_service_tier": {
+      "reason": "Codex multi-agent v2 runtime setting; Claude subagents have no message board or spawn-tool surface config.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "ec7e205e702e",
+      "recheck_after": "2027-06-16"
+    },
+    "MultiAgentV2ConfigToml.interrupt_at_item_boundary": {
+      "reason": "Codex multi-agent v2 runtime setting; Claude subagents have no message board or spawn-tool surface config.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "eadcffeb7337",
+      "recheck_after": "2027-06-16"
+    },
     "MultiAgentV2ConfigToml.message_board_in_memory": {
       "reason": "Codex multi-agent v2 runtime setting; Claude subagents have no message board or direct-message tool config.",
       "decided_in": "#65",
@@ -2481,6 +4117,17 @@
       "schema_desc_hash": "c9c01a9de3a1",
       "recheck_after": "2027-04-03"
     },
+    "MultiAgentV2ConfigToml.message_board_remote": {
+      "reason": "Codex multi-agent v2 runtime setting; Claude subagents have no message board or spawn-tool surface config.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "558d9fa96b81",
+      "recheck_after": "2027-06-16"
+    },
     "MultiAgentV2ConfigToml.multi_agent_mode_hint_text": {
       "reason": "Codex multi-agent host UI hint text; no Claude equivalent.",
       "decided_in": "#31",
@@ -2490,6 +4137,17 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-01-07"
+    },
+    "MultiAgentV2ConfigToml.preserve_fork_prefix": {
+      "reason": "Codex multi-agent v2 runtime setting; Claude subagents have no message board or spawn-tool surface config.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "f4bfe18d7005",
+      "recheck_after": "2027-06-16"
     },
     "MultiAgentV2ConfigToml.subagent_developer_instructions": {
       "reason": "Codex fallback developer prompt for subagents without role-specific instructions; Claude carries subagent instructions in the agent file body, not a settings key.",
@@ -2513,6 +4171,67 @@
       "schema_desc_hash": "3d17f2950f35",
       "recheck_after": "2027-01-29"
     },
+    "NetworkMitmActionToml.aws_sigv4": {
+      "reason": "Codex network MITM hook action; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "NetworkMitmActionToml.body_secret_substitution": {
+      "reason": "Codex network MITM hook action; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "NetworkMitmHookToml.ports": {
+      "reason": "Codex network MITM hook matcher; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "NetworkMitmHookToml.schemes": {
+      "reason": "Codex network MITM hook matcher; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "NetworkMitmInjectedHeaderToml.placeholder": {
+      "reason": "Codex network MITM injected header; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "NetworkMitmToml.version": {
+      "reason": "Codex network MITM config version; Claude has no request-rewriting proxy settings.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "98a5eb31688a",
+      "recheck_after": "2027-06-16"
+    },
     "NetworkProxyConfigToml.credential_broker": {
       "reason": "Codex network-proxy credential source; Claude settings.json has no proxy configuration (proxying is env-driven via HTTPS_PROXY).",
       "decided_in": "#56",
@@ -2532,6 +4251,28 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-03-19"
+    },
+    "NetworkProxyConfigToml.transparent_tcp": {
+      "reason": "Codex managed sandbox network proxy setting; Claude settings.json has no proxy configuration (proxying is env-driven via HTTPS_PROXY).",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "268ee50b0bd8",
+      "recheck_after": "2027-06-16"
+    },
+    "NetworkToml.transparent_tcp": {
+      "reason": "Codex managed sandbox network proxy setting; Claude settings.json has no proxy configuration (proxying is env-driven via HTTPS_PROXY).",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "268ee50b0bd8",
+      "recheck_after": "2027-06-16"
     },
     "NonPrefixedMcpToolNamesConfigToml.enabled": {
       "reason": "Lets Codex expose MCP tools without a server prefix; Claude always namespaces MCP tools as mcp__<server>__<tool> and cannot opt out.",
@@ -2554,6 +4295,17 @@
       "schema_desc_hash": "7af63e454a84",
       "recheck_after": "2027-01-29"
     },
+    "Notice.hide_gov_cloud_guidance": {
+      "reason": "Codex one-time notice acknowledgement written by Codex itself; not user configuration.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "4ccf3787a0dd",
+      "recheck_after": "2027-06-16"
+    },
     "OrchestratorToml.mcp": {
       "reason": "Codex orchestrator-subsystem feature toggle (bare $ref to FeatureToggleToml {enabled}); unrelated to Claude mcpServers/skills content configs. See codex_top_level.orchestrator.",
       "decided_in": "#24",
@@ -2574,6 +4326,28 @@
       },
       "schema_desc_hash": "3dea5ec46e4f",
       "recheck_after": "2027-01-02"
+    },
+    "OtelConfigToml.headers_helper": {
+      "reason": "Codex OTLP exporter setting; Claude telemetry is configured through OTEL_* env vars, not a mapped settings key.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "f37f4abfce3c",
+      "recheck_after": "2027-06-16"
+    },
+    "OtelConfigToml.headers_helper_refresh_interval_ms": {
+      "reason": "Codex OTLP exporter setting; Claude telemetry is configured through OTEL_* env vars, not a mapped settings key.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "18ca4a62b96b",
+      "recheck_after": "2027-06-16"
     },
     "OtelConfigToml.log_agent_responses": {
       "reason": "Codex OTLP log export opt-in; Claude telemetry is configured through env vars, not a mapped settings key.",
@@ -2597,6 +4371,17 @@
       "schema_desc_hash": "f9404ef9dca8",
       "recheck_after": "2027-04-03"
     },
+    "OtelConfigToml.log_sse_deltas": {
+      "reason": "Codex OTLP exporter setting; Claude telemetry is configured through OTEL_* env vars, not a mapped settings key.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "f8d08f689df2",
+      "recheck_after": "2027-06-16"
+    },
     "OtelConfigToml.tool_result": {
       "reason": "Codex OpenTelemetry tool-result log sizing; Claude exposes telemetry through OTEL_* env vars and otelHeadersHelper, neither of which carries a log byte budget.",
       "decided_in": "#56",
@@ -2608,67 +4393,102 @@
       "schema_desc_hash": "cdf85f487616",
       "recheck_after": "2027-02-27"
     },
-    "PluginMcpServerConfig.ema_auth": {
-      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "PermissionProfileToml.credentials": {
+      "reason": "Codex permission-profile credential binding; Claude permissions have no credential attachment.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "aa1e2ee67b9c",
-      "recheck_after": "2027-04-03"
+      "recheck_after": "2027-06-16"
     },
-    "PluginMcpServerEmaAuthConfig.authorization_server_issuer": {
-      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "PluginConfig.apps": {
+      "reason": "Codex remote/hosted plugin metadata; ai-config-sync syncs local plugin content only, not ChatGPT-hosted plugin provisioning.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "c4f161e46387",
+      "recheck_after": "2027-06-16"
     },
-    "PluginMcpServerEmaAuthConfig.client_id": {
-      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "PluginConfig.auto_provision": {
+      "reason": "Codex remote/hosted plugin metadata; ai-config-sync syncs local plugin content only, not ChatGPT-hosted plugin provisioning.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "8856504d3dfe",
+      "recheck_after": "2027-06-16"
     },
-    "PluginMcpServerEmaAuthConfig.resource": {
-      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "PluginConfig.release_id": {
+      "reason": "Codex remote/hosted plugin metadata; ai-config-sync syncs local plugin content only, not ChatGPT-hosted plugin provisioning.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "e6b5947bfb57",
+      "recheck_after": "2027-06-16"
     },
-    "PluginMcpServerEmaAuthConfig.scopes": {
-      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "PluginConfig.remote_plugin_id": {
+      "reason": "Codex remote/hosted plugin metadata; ai-config-sync syncs local plugin content only, not ChatGPT-hosted plugin provisioning.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "b3dffe4d9a6e",
+      "recheck_after": "2027-06-16"
     },
-    "PluginMcpServerEmaAuthConfig.url": {
-      "reason": "Codex MCP enterprise-managed auth (EMA); ai-config-sync maps MCP tool-approval only, never transport/auth (same ground as RawMcpServerConfig.auth).",
-      "decided_in": "#65",
-      "decided_at": "2026-10-05",
+    "PluginsConfigToml._default": {
+      "reason": "Codex default activation for installed plugins; Claude enables plugins per entry in enabledPlugins with no default switch.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
       "direction": {
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "75fa09e82c75",
-      "recheck_after": "2027-04-03"
+      "schema_desc_hash": "2865cbfc0f63",
+      "recheck_after": "2027-06-16"
+    },
+    "PluginsDefaultConfig.enabled": {
+      "reason": "Codex default activation for installed plugins; Claude enables plugins per entry in enabledPlugins with no default switch.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "Preset.input": {
+      "reason": "Codex TUI saved input preset; Claude has no saved-input picker.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "db3917ff9e68",
+      "recheck_after": "2027-06-16"
+    },
+    "Preset.label": {
+      "reason": "Codex TUI saved input preset; Claude has no saved-input picker.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "bb662f212318",
+      "recheck_after": "2027-06-16"
     },
     "RawMcpServerConfig.auth": {
       "reason": "Codex MCP server auth/credentials; ai-config-sync maps MCP tool-approval only, never transport/auth. No cross-host sync.",
@@ -2679,6 +4499,17 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-01-07"
+    },
+    "RawMcpServerConfig.http_headers_helper_env_vars": {
+      "reason": "Codex env passthrough list for the MCP headers helper; Claude headersHelper has no such list. Not rendered by claude -> codex MCP sync, so an existing Codex value is kept on same-transport overwrite.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "e8cd3612c8c4",
+      "recheck_after": "2027-06-16"
     },
     "RawMcpServerConfig.omit_tools_from": {
       "reason": "Codex per-server tool-surface filter (code_mode/deferred/direct); Claude gates MCP tools by name through permissions, not by exposure surface. Note: unlike the other drops this one is rewritten territory — an existing Codex value is removed on the next claude -> codex MCP sync.",
@@ -2712,6 +4543,60 @@
       "schema_desc_hash": "957d6895dd9e",
       "recheck_after": "2027-04-03"
     },
+    "RealtimeAudioToml.microphone_channel": {
+      "reason": "Codex realtime voice microphone setting; Claude voice input has no channel selection.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "eca29d2b0eaa",
+      "recheck_after": "2027-06-16"
+    },
+    "RemoteMessageBoardConfigToml.bearer_token": {
+      "reason": "Codex multi-agent remote message board endpoint; Claude subagents have no message board.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "018d8f99024d",
+      "recheck_after": "2027-06-16"
+    },
+    "RemoteMessageBoardConfigToml.bearer_token_env_var": {
+      "reason": "Codex multi-agent remote message board endpoint; Claude subagents have no message board.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "05181bf4317d",
+      "recheck_after": "2027-06-16"
+    },
+    "RemoteMessageBoardConfigToml.url": {
+      "reason": "Codex multi-agent remote message board endpoint; Claude subagents have no message board.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "ResponsesToml.process_mode": {
+      "reason": "Codex model-response processing mode; Claude has no equivalent setting.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "4b250eedc55a",
+      "recheck_after": "2027-06-16"
+    },
     "RolloutBudgetConfigToml.enabled": {
       "reason": "Codex rollout weighted-token budget; no Claude equivalent.",
       "decided_in": "#24",
@@ -2722,6 +4607,28 @@
       },
       "recheck_after": "2027-01-02"
     },
+    "RolloutBudgetConfigToml.enforce_limit": {
+      "reason": "Codex rollout weighted-token budget; no Claude equivalent.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "9dbec50b27f4",
+      "recheck_after": "2027-06-16"
+    },
+    "RolloutBudgetConfigToml.limit_budget": {
+      "reason": "Codex rollout weighted-token budget; no Claude equivalent.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "a1df146a8422",
+      "recheck_after": "2027-06-16"
+    },
     "RolloutBudgetConfigToml.limit_tokens": {
       "reason": "Codex rollout weighted-token budget; no Claude equivalent.",
       "decided_in": "#24",
@@ -2730,7 +4637,8 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "recheck_after": "2027-01-02"
+      "recheck_after": "2027-01-02",
+      "schema_desc_hash": "da7c09756cd7"
     },
     "RolloutBudgetConfigToml.prefill_token_weight": {
       "reason": "Codex rollout weighted-token budget; no Claude equivalent.",
@@ -2741,6 +4649,17 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-01-02"
+    },
+    "RolloutBudgetConfigToml.reminder_at_context_start": {
+      "reason": "Codex rollout weighted-token budget; no Claude equivalent.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "0a85db810316",
+      "recheck_after": "2027-06-16"
     },
     "RolloutBudgetConfigToml.reminder_at_remaining_tokens": {
       "reason": "Codex rollout weighted-token budget; no Claude equivalent.",
@@ -2762,6 +4681,81 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-01-02"
+    },
+    "RolloutTraceToml.max_bytes": {
+      "reason": "Codex local rollout trace capture limits; Claude has no rollout trace recorder.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "90b6df31aa2c",
+      "recheck_after": "2027-06-16"
+    },
+    "RolloutTraceToml.max_payload_bytes": {
+      "reason": "Codex local rollout trace capture limits; Claude has no rollout trace recorder.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "096d149169a8",
+      "recheck_after": "2027-06-16"
+    },
+    "RuntimeAgentInstancesConfigToml.enabled": {
+      "reason": "Codex runtime agent instance mode; Claude subagents are defined by files, not a runtime instance switch.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "RuntimeAgentInstancesConfigToml.mode": {
+      "reason": "Codex runtime agent instance mode; Claude subagents are defined by files, not a runtime instance switch.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "SendMessageToUserAsyncConfigToml.direct_only": {
+      "reason": "Codex async send-to-user tool toggle; Claude has no async user-messaging tool setting.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "f26a6811262b",
+      "recheck_after": "2027-06-16"
+    },
+    "SendMessageToUserAsyncConfigToml.root_agent": {
+      "reason": "Codex async send-to-user tool toggle; Claude has no async user-messaging tool setting.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "b7aad0b912fb",
+      "recheck_after": "2027-06-16"
+    },
+    "SendMessageToUserAsyncConfigToml.subagents": {
+      "reason": "Codex async send-to-user tool toggle; Claude has no async user-messaging tool setting.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "9ac81ea54c96",
+      "recheck_after": "2027-06-16"
     },
     "ShellEnvironmentPolicyToml.filters": {
       "reason": "Codex shell environment filter patterns; Claude sets env vars via settings.env and has no filter policy.",
@@ -2805,6 +4799,26 @@
       },
       "recheck_after": "2027-03-11"
     },
+    "StatusLineProviderId.server": {
+      "reason": "Codex status line backed by an MCP tool; Claude statusLine runs a shell command, so the provider id has nothing to map to.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
+    "StatusLineProviderId.tool": {
+      "reason": "Codex status line backed by an MCP tool; Claude statusLine runs a shell command, so the provider id has nothing to map to.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "recheck_after": "2027-06-16"
+    },
     "TokenBudgetConfigToml.auto_compact_fallback_buffer_tokens": {
       "reason": "Codex auto-compact fallback token reserve; Claude autoCompactEnabled is an on/off toggle with no budget tuning. Same family as reminder_threshold_tokens.",
       "decided_in": "#33",
@@ -2826,6 +4840,17 @@
       },
       "schema_desc_hash": "60db33b1df65",
       "recheck_after": "2027-01-25"
+    },
+    "TokenBudgetConfigToml.context_window_as_tool_output": {
+      "reason": "Codex context-window budget presentation; Claude has no equivalent setting.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "1e7c603678d1",
+      "recheck_after": "2027-06-16"
     },
     "TokenBudgetConfigToml.enabled": {
       "reason": "Codex pre-auto-compaction reminder; nearest Claude controls are env vars (CLAUDE_AUTOCOMPACT_PCT_OVERRIDE, CLAUDE_CODE_AUTO_COMPACT_WINDOW) which are not sync targets.",
@@ -2924,6 +4949,17 @@
       },
       "recheck_after": "2027-01-29"
     },
+    "Tui.agents_overview_grouping": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "ee39efb6d7ba",
+      "recheck_after": "2027-06-16"
+    },
     "Tui.auto_recap": {
       "reason": "Codex TUI automatic recap toggle. Claude awaySummaryEnabled is the same idea, but it sits in claude_top_level while this key is codex_nested, so bidirectional-equiv cannot pair them, and no sync area covers plain settings keys.",
       "decided_in": "#60",
@@ -2935,6 +4971,17 @@
       "schema_desc_hash": "ae55620b505e",
       "recheck_after": "2027-03-11"
     },
+    "Tui.collapse_turn_details": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "a6749c635a6a",
+      "recheck_after": "2027-06-16"
+    },
     "Tui.copy_on_select": {
       "reason": "Codex TUI mouse copy-on-select behavior; terminal-specific and no sync area covers plain settings keys.",
       "decided_in": "#65",
@@ -2943,8 +4990,41 @@
         "claude_to_codex": "drop",
         "codex_to_claude": "drop"
       },
-      "schema_desc_hash": "a1a44f0a7b6b",
+      "schema_desc_hash": "efbc4ac87aa8",
       "recheck_after": "2027-04-03"
+    },
+    "Tui.copy_on_select_clear_selection": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "63cd008fee9c",
+      "recheck_after": "2027-06-16"
+    },
+    "Tui.default_cloud_environments": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "8214aba2336e",
+      "recheck_after": "2027-06-16"
+    },
+    "Tui.default_hosts": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "ef7cab284c56",
+      "recheck_after": "2027-06-16"
     },
     "Tui.disable_paste_burst": {
       "reason": "Codex TUI paste-burst toggle superseding the legacy top-level disable_paste_burst; Claude has no paste-handling setting.",
@@ -2978,6 +5058,39 @@
       },
       "schema_desc_hash": "48d0be127f8d",
       "recheck_after": "2027-04-03"
+    },
+    "Tui.max_conversation_width": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "41fba5e4aa5b",
+      "recheck_after": "2027-06-16"
+    },
+    "Tui.mouse_scroll_speed": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "a47d98a863fe",
+      "recheck_after": "2027-06-16"
+    },
+    "Tui.presets": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "79e9d7fc6050",
+      "recheck_after": "2027-06-16"
     },
     "Tui.question_esc_back": {
       "reason": "Codex TUI composer navigation preference for async questions; Claude has no equivalent settings key.",
@@ -3045,6 +5158,28 @@
       "schema_desc_hash": "965fd4026b74",
       "recheck_after": "2027-03-19"
     },
+    "Tui.sidebar_width_percent": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "1f8927641b48",
+      "recheck_after": "2027-06-16"
+    },
+    "Tui.status_line_provider": {
+      "reason": "Codex TUI display preference; no sync area covers plain settings keys.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "b8b18b857020",
+      "recheck_after": "2027-06-16"
+    },
     "TuiAgentsKeymap.archive": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
       "decided_in": "#64",
@@ -3066,6 +5201,17 @@
       },
       "schema_desc_hash": "d4535123e111",
       "recheck_after": "2027-03-19"
+    },
+    "TuiAgentsKeymap.fork": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "7c96be9c7ac8",
+      "recheck_after": "2027-06-16"
     },
     "TuiAgentsKeymap.hide": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
@@ -3099,6 +5245,28 @@
       },
       "schema_desc_hash": "9c05aa7de76e",
       "recheck_after": "2027-04-03"
+    },
+    "TuiAgentsKeymap.next_group": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "eacf82e15880",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiAgentsKeymap.previous_group": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "d645976df4c4",
+      "recheck_after": "2027-06-16"
     },
     "TuiAgentsKeymap.rename": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
@@ -3155,6 +5323,17 @@
       "schema_desc_hash": "dc4a6190fa67",
       "recheck_after": "2027-02-22"
     },
+    "TuiAgentsKeymap.toggle_pin": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "dc825f9cdc0c",
+      "recheck_after": "2027-06-16"
+    },
     "TuiChatKeymap.next_permission_mode": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
       "decided_in": "#56",
@@ -3165,6 +5344,17 @@
       },
       "schema_desc_hash": "355227b424d1",
       "recheck_after": "2027-02-27"
+    },
+    "TuiChatKeymap.open_presets": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "b462fe9e83d4",
+      "recheck_after": "2027-06-16"
     },
     "TuiChatKeymap.previous_permission_mode": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
@@ -3187,6 +5377,28 @@
       },
       "schema_desc_hash": "d3632d11c5c8",
       "recheck_after": "2027-03-11"
+    },
+    "TuiChatKeymap.scroll_down": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "694ce8fc78ff",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiChatKeymap.scroll_up": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "4d52ba9473da",
+      "recheck_after": "2027-06-16"
     },
     "TuiChatKeymap.skip_question": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
@@ -3220,6 +5432,28 @@
       },
       "schema_desc_hash": "3b70613541ee",
       "recheck_after": "2027-02-27"
+    },
+    "TuiComposerKeymap.redo": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "df53865c5a51",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiComposerKeymap.undo": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "50f19599bcec",
+      "recheck_after": "2027-06-16"
     },
     "TuiEffects.effort": {
       "reason": "Codex TUI per-effect animation toggle; Claude prefersReducedMotion only reduces motion and does not gate individual effects.",
@@ -3287,6 +5521,50 @@
       "schema_desc_hash": "1bdb66830ee1",
       "recheck_after": "2027-04-03"
     },
+    "TuiGlobalKeymap.change_host": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "e78977323fb8",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.choose_cloud_environment": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "3fea2f8c1c54",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.close_sidebar_tab": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "5be7b55895b0",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.equalize_pane_widths": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "063cfddeee52",
+      "recheck_after": "2027-06-16"
+    },
     "TuiGlobalKeymap.find_transcript": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
       "decided_in": "#65",
@@ -3309,6 +5587,127 @@
       "schema_desc_hash": "f7fffab9fc85",
       "recheck_after": "2027-04-03"
     },
+    "TuiGlobalKeymap.focus_main_composer": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "3adea7dfae5e",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.focus_pane_left": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "0e4f0fe4d59a",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.focus_pane_right": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "f333cced4e35",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.focus_sidebar_content": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "dc426b3ff356",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.focus_sidebar_tabs": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "6f9875bf9587",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.hide_pane": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "c906d4956ef2",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.leader": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "fc5e4297d8f4",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.maximize_pane_width": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "55ecbc6306a6",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.minimize_pane_width": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "d81b4e34673e",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.move_divider_left": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "d80659d67ac5",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.move_divider_right": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "1a1e891d7a22",
+      "recheck_after": "2027-06-16"
+    },
     "TuiGlobalKeymap.open_agents": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
       "decided_in": "#53",
@@ -3319,6 +5718,61 @@
       },
       "schema_desc_hash": "8d8df08a1cdf",
       "recheck_after": "2027-02-22"
+    },
+    "TuiGlobalKeymap.resize_panes": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "ecd882a27616",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.select_transcript": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "5fb3cf7b9854",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.sidebar_down": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "d973cacc7325",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.sidebar_up": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "798eb11705f4",
+      "recheck_after": "2027-06-16"
+    },
+    "TuiGlobalKeymap.toggle_pane_zoom": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "a6f7bc86603f",
+      "recheck_after": "2027-06-16"
     },
     "TuiGlobalKeymap.toggle_side_conversation": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
@@ -3361,6 +5815,17 @@
       },
       "schema_desc_hash": "2f9d642d3ff0",
       "recheck_after": "2027-04-03"
+    },
+    "TuiPagerKeymap.mark_markdown": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "200703e1ea7d",
+      "recheck_after": "2027-06-16"
     },
     "TuiRendering.lists": {
       "reason": "Codex TUI rich-rendering toggle; Claude has no renderer settings and no sync area covers plain settings keys.",
@@ -3405,6 +5870,17 @@
       },
       "schema_desc_hash": "e42837f46abc",
       "recheck_after": "2027-04-03"
+    },
+    "TuiVimNormalKeymap.delete_char_backward": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "73be83eac775",
+      "recheck_after": "2027-06-16"
     },
     "TuiVimNormalKeymap.enter_replace_mode": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
@@ -3461,6 +5937,17 @@
       "schema_desc_hash": "f0fd28548639",
       "recheck_after": "2027-03-11"
     },
+    "TuiVimNormalKeymap.paste_before": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "b6f5b4b2c8c3",
+      "recheck_after": "2027-06-16"
+    },
     "TuiVimNormalKeymap.redo": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
       "decided_in": "#60",
@@ -3493,6 +5980,17 @@
       },
       "schema_desc_hash": "070f3bdba8cb",
       "recheck_after": "2027-02-22"
+    },
+    "TuiVimNormalKeymap.substitute_line": {
+      "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "0b45db210bf3",
+      "recheck_after": "2027-06-16"
     },
     "TuiVimNormalKeymap.till_backward": {
       "reason": "Codex TUI keybinding. Claude also has keybindings, but in a separate file (~/.claude/keybindings.json) whose action vocabulary and per-context model do not line up with Codex [tui.keymap.*]; no mapping.",
@@ -3646,6 +6144,17 @@
         "codex_to_claude": "drop"
       },
       "recheck_after": "2027-01-29"
+    },
+    "WindowsToml.allow_mxc": {
+      "reason": "Codex Windows sandbox MXC switch; Claude Windows sandboxing has no MXC option.",
+      "decided_in": "#66",
+      "decided_at": "2026-12-18",
+      "direction": {
+        "claude_to_codex": "drop",
+        "codex_to_claude": "drop"
+      },
+      "schema_desc_hash": "29d7e74b0935",
+      "recheck_after": "2027-06-16"
     }
   }
 }

@@ -1,27 +1,27 @@
 [
   {
-    "body": "Release 0.162.0-alpha.7\n\n",
-    "published_at": "2026-10-02T13:48:03Z",
-    "tag_name": "rust-v0.162.0-alpha.7"
+    "body": "## New Features\n\n- GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)\n\n## Bug Fixes\n\n- Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3\n\n\n",
+    "published_at": "2026-12-11T23:26:08Z",
+    "tag_name": "rust-v0.177.3"
   },
   {
-    "body": "Release 0.162.0-alpha.6\n\n",
-    "published_at": "2026-10-02T11:45:43Z",
-    "tag_name": "rust-v0.162.0-alpha.6"
+    "body": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1\n\n\n\n",
+    "published_at": "2026-12-11T05:52:49Z",
+    "tag_name": "rust-v0.177.1"
   },
   {
-    "body": "Release 0.162.0-alpha.5\n\n",
-    "published_at": "2026-10-02T08:11:11Z",
-    "tag_name": "rust-v0.162.0-alpha.5"
+    "body": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.176.0...rust-v0.176.1\n\n\n\n",
+    "published_at": "2026-12-11T04:46:14Z",
+    "tag_name": "rust-v0.176.1"
   },
   {
-    "body": "Release 0.162.0-alpha.4\n\n",
-    "published_at": "2026-10-02T05:44:28Z",
-    "tag_name": "rust-v0.162.0-alpha.4"
+    "body": "Release 0.178.0-alpha.3\n\n",
+    "published_at": "2026-12-11T03:19:47Z",
+    "tag_name": "rust-v0.178.0-alpha.3"
   },
   {
-    "body": "Release 0.162.0-alpha.3\n\n",
-    "published_at": "2026-10-02T03:38:25Z",
-    "tag_name": "rust-v0.162.0-alpha.3"
+    "body": "## New Features\n\n- Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589)\n- Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599)\n- Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588)\n- View automation review cards and task statuses in Dot conversations. (#66536)\n- Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513)\n\n## Bug Fixes\n\n- Ensure steering messages sent during automatic compaction reach the next model request. (#66531)\n- Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559)\n- Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604)\n- Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517)\n- Preserve sandbox protections for workspace metadata when resuming workers. (#66576)\n- Fix copied clipboard contents disappearing on OpenBSD. (#66545)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.176.0...rust-v0.177.0\n\n- #66513 Export OpenTelemetry signals through the managed gateway @abhinav-oai\n- #66514 Keep the `never` approval warning when network access is restricted @goodman-oai\n- #66517 Omit hook-controlled shell and patch arguments from model metadata @Aismit\n- #66519 Bound MCP tool call arguments and errors in paginated history @owenlin0\n- #66521 Test TUI status line reflow and rendering across resizes @joesavona\n- #66522 Add visual fixtures for the TUI's UI Tree renderer @joesavona\n- #66523 Add visual reviews and regeneration for UI Tree fixtures @joesavona\n- #66524 Compare UI Tree fixture captures against verified baselines @joesavona\n- #66527 Expand UI tree renderer test coverage @joesavona\n- #66528 Expand UI Tree visual regression coverage @joesavona\n- #66529 Check UI Tree fixtures against pinned React layouts @joesavona\n- #66530 Allow hosts to restrict tools per model step @cazhang-oai\n- #66531 Send queued steers in the first request after auto-compaction @dkovalenko-oai\n- #66532 Carry the source turn's cyber access program into composer predictions @jamy-OAI\n- #66536 Show automation review cards in Dot conversations @fcoury-oai\n- #66540 Verify the file path in the Kitty pet rendering test @dylan-hurd-oai\n- #66541 Wait for model startup in TUI session and steer tests @dylan-hurd-oai\n- #66542 Disable system proxy fallback in TUI analytics tests @dylan-hurd-oai\n- #66545 Keep native clipboard contents available on OpenBSD @fcoury-oai\n- #66547 Include a local environment in MCP interaction tests @dylan-hurd-oai\n- #66548 Set the MCP server working directory in tool scenario tests @dylan-hurd-oai\n- #66550 Skip MCP server lookup for skills without MCP dependencies @won-openai\n- #66553 Stabilize CLI and TUI startup tests @dylan-hurd-oai\n- #66555 Keep live TUI thread views when switching conversations @bc-openai\n- #66558 Add an account plugin catalog for the Cloud picker @bc-openai\n- #66559 Preserve plugin mentions across Codex TUI submission and recall @bc-openai\n- #66562 Support numeric counts in TUI Vim mode @bc-openai\n- #66565 Keep live TUI thread views for side chats @bc-openai\n- #66567 Enable mentions for installed plugins in Codex Cloud @bc-openai\n- #66576 Preserve sandbox metadata protections when resuming workers @viyatb-oai\n- #66580 Defer current-time tool discovery in Code Mode @dylan-hurd-oai\n- #66586 Keep live TUI task views across Command Center switches @bc-openai\n- #66588 Add Vim normal-mode bindings for `P`, `X`, and `S` @bc-openai\n- #66589 Show installed ChatGPT plugins in Cloud `/plugins` @bc-openai\n- #66597 Include steering inputs and attachments in turn metadata @btraut-openai\n- #66599 Reuse live Cloud threads when switching views in the TUI @bc-openai\n- #66604 Give project instruction loading five minutes before timing out @jif-oai\n\n\n",
+    "published_at": "2026-12-11T00:32:06Z",
+    "tag_name": "rust-v0.177.0"
   }
 ]

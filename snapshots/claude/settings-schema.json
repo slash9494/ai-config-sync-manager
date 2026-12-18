@@ -30,6 +30,14 @@
               "description": "Optional permission-rule-syntax filter (e.g., \"Bash(git *)\"). Evaluated only on tool-related events (PreToolUse, PostToolUse, PostToolUseFailure, PermissionRequest, PermissionDenied); on other events a hook with `if` set never runs. See https://code.claude.com/docs/en/hooks-guide#filter-hooks-with-matchers",
               "type": "string"
             },
+            "onFailure": {
+              "description": "Whether the action that triggered the hook goes ahead when the hook fails: it can't start, exits with a code other than 0 or 2, times out, or prints invalid JSON. \"block\" does what exit code 2 does on that event, and denies the request on PermissionRequest. Leaving it unset isn't always the same as \"continue\". No effect on Stop, SubagentStop, TaskCompleted, and TeammateIdle hooks, or when async or asyncRewake is set. Requires Claude Code v2.1.295 or later. See https://code.claude.com/docs/en/hooks#block-the-action-when-a-hook-fails",
+              "enum": [
+                "continue",
+                "block"
+              ],
+              "type": "string"
+            },
             "shell": {
               "description": "Shell interpreter for the command. \"bash\" uses the login shell (bash/zsh/sh); \"powershell\" uses pwsh. Defaults to bash.",
               "enum": [
@@ -163,6 +171,14 @@
               "description": "Optional permission-rule-syntax filter. Evaluated only on tool-related events (PreToolUse, PostToolUse, PostToolUseFailure, PermissionRequest, PermissionDenied); on other events a hook with `if` set never runs. See https://code.claude.com/docs/en/hooks-guide#filter-hooks-with-matchers",
               "type": "string"
             },
+            "onFailure": {
+              "description": "Whether the action that triggered the hook goes ahead when the hook fails: the connection fails, the response status isn't 2xx, it times out, or the response body is invalid. \"block\" does what exit code 2 does on that event, and denies the request on PermissionRequest. No effect on Stop, SubagentStop, TaskCompleted, and TeammateIdle hooks. Requires Claude Code v2.1.295 or later. See https://code.claude.com/docs/en/hooks#block-the-action-when-a-hook-fails",
+              "enum": [
+                "continue",
+                "block"
+              ],
+              "type": "string"
+            },
             "statusMessage": {
               "description": "Custom spinner message displayed while the hook runs",
               "type": "string"
@@ -201,6 +217,14 @@
               "additionalProperties": true,
               "description": "Arguments passed to the tool. String values support ${path} substitution from hook JSON input (e.g., ${tool_input.file_path}, ${cwd})",
               "type": "object"
+            },
+            "onFailure": {
+              "description": "Whether the action that triggered the hook goes ahead when the hook fails: the server isn't connected, the tool returns an error, it times out, or the output is invalid. \"block\" does what exit code 2 does on that event, and denies the request on PermissionRequest. No effect on Stop, SubagentStop, TaskCompleted, and TeammateIdle hooks. Requires Claude Code v2.1.328 or later. See https://code.claude.com/docs/en/hooks#block-the-action-when-a-hook-fails",
+              "enum": [
+                "continue",
+                "block"
+              ],
+              "type": "string"
             },
             "server": {
               "description": "Name of a configured MCP server (must already be connected)",
@@ -749,6 +773,21 @@
             "required": [
               "source",
               "pathPattern"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "description": "Stops skills-directory plugins (folders under ~/.claude/skills/ or a project's .claude/skills/ that carry a .claude-plugin/plugin.json) from loading. Matches no marketplace. See https://code.claude.com/docs/en/plugins/org#blocklist-with-blockedmarketplaces",
+            "properties": {
+              "source": {
+                "const": "skills-dir",
+                "description": "Block skills-directory plugins",
+                "type": "string"
+              }
+            },
+            "required": [
+              "source"
             ],
             "type": "object"
           }
@@ -3064,7 +3103,7 @@
         }
       },
       "propertyNames": {
-        "pattern": "^[A-Z_][A-Z0-9_]*$"
+        "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"
       },
       "type": "object"
     },
@@ -3948,6 +3987,10 @@
           },
           "type": "array",
           "uniqueItems": true
+        },
+        "blockWritesOutsideWorkingDirectories": {
+          "description": "When true, the Write, Edit, and NotebookEdit tools refuse paths outside the working directories in every permission mode, including bypassPermissions, apart from some of Claude Code's own files. Does not limit shell commands, MCP tools, or the programs hooks run; use sandboxing for those. A true in any settings file applies; false is the same as unset. Requires Claude Code v2.1.314 or later. See https://code.claude.com/docs/en/settings-reference#permissions-blockwritesoutsideworkingdirectories",
+          "type": "boolean"
         },
         "defaultMode": {
           "description": "Default permission mode.\n\"default\": prompts on first use.\nUNDOCUMENTED. \"manual\": accepted alias for \"default\" (the CLI/VS Code/JetBrains UI now labels this mode \"Manual\" as of v2.1.200; permission-modes.md has not yet been updated to mention it).\n\"acceptEdits\": auto-accepts file edits.\n\"plan\": read-only, no modifications.\nUNDOCUMENTED. \"delegate\": coordination-only for agent team leads (agent teams are experimental; enable via CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS).\n\"dontAsk\": auto-denies unless pre-approved via permissions.\n\"bypassPermissions\": skips all prompts (use only in isolated environments).\n\"auto\": auto-approves tool calls with background safety checks that verify actions align with your request.\nSee https://code.claude.com/docs/en/permissions",
@@ -4854,6 +4897,21 @@
             "required": [
               "source",
               "pathPattern"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "description": "Keeps skills-directory plugins (folders under ~/.claude/skills/ or a project's .claude/skills/ that carry a .claude-plugin/plugin.json) loading while an allowlist is set. Matches no marketplace. See https://code.claude.com/docs/en/plugins/org#keep-skills-directory-plugins-loading",
+            "properties": {
+              "source": {
+                "const": "skills-dir",
+                "description": "Identifies the marketplace source type",
+                "type": "string"
+              }
+            },
+            "required": [
+              "source"
             ],
             "type": "object"
           }

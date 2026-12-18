@@ -1,0 +1,12 @@
+[[hooks.PreToolUse]]
+matcher = "Bash"
+
+[[hooks.PreToolUse.hooks]]
+type = "command"
+command = "echo Pre"
+
+[[hooks.PreModelRequest]]
+
+[[hooks.PreModelRequest.hooks]]
+type = "command"
+command = "echo model"

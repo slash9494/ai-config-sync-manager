@@ -15,7 +15,8 @@ const codexFixtures = fileURLToPath(new URL("./codex-fixtures", import.meta.url)
 // array loosely validated, so an unknown key appended there is silently accepted.
 const UNKNOWN_ROOT_KEY = "totally_unknown_field_xyz = 42\n";
 const CONFIG_PARSE_ERROR = /Error loading config\.toml/;
-const CODEX_STARTED = /OpenAI Codex v/;
+// Since codex 0.179 a logged-out exec stops at the login check, which runs only after config.toml loaded.
+const CODEX_STARTED = /OpenAI Codex v|Error: Not logged in\./;
 const CODEX_JUDGE_TIMEOUT_MS = 12000;
 
 function binaryAvailable(name) {

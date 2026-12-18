@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "guard.sh",
+            "onFailure": "block"
+          }
+        ],
+        "matcher": "Bash"
+      }
+    ]
+  }
+}

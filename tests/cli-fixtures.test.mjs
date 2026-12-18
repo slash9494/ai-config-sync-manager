@@ -2986,7 +2986,7 @@ test("sync apply keeps unsupported hooks as managed metadata", () => {
   mkdirSync(join(fixture.project, ".codex"), { recursive: true });
   writeJson(join(fixture.project, ".claude/settings.json"), {
     hooks: {
-      Notification: [
+      Stop: [
         {
           hooks: [
             {
@@ -3000,12 +3000,12 @@ test("sync apply keeps unsupported hooks as managed metadata", () => {
   });
   writeFileSync(join(fixture.project, ".codex/config.toml"), "");
 
-  runCli(fixture, ["sync", "--scope", "project", "--include", "hooks:Notification", "--apply"]);
+  runCli(fixture, ["sync", "--scope", "project", "--include", "hooks:Stop", "--apply"]);
   const config = readFileSync(join(fixture.project, ".codex/config.toml"), "utf8");
 
   assert.match(config, /# BEGIN ai-config-sync hooks/);
-  assert.match(config, /# hooks\.Notification = /);
-  assert.doesNotMatch(config, /\[\[hooks\.Notification\]\]/);
+  assert.match(config, /# hooks\.Stop = /);
+  assert.doesNotMatch(config, /\[\[hooks\.Stop\]\]/);
 });
 
 test("sync apply with hook subset preserves previously synced hooks", () => {
@@ -3014,7 +3014,7 @@ test("sync apply with hook subset preserves previously synced hooks", () => {
   mkdirSync(join(fixture.project, ".codex"), { recursive: true });
   writeJson(join(fixture.project, ".claude/settings.json"), {
     hooks: {
-      Notification: [{ hooks: [{ type: "command", command: "echo notify" }] }],
+      SessionStart: [{ hooks: [{ type: "command", command: "echo notify" }] }],
       PreToolUse: [{ matcher: "Bash", hooks: [{ type: "command", command: "echo pre" }] }],
       Stop: [{ hooks: [{ type: "command", command: "echo stop" }] }],
     },
@@ -3026,13 +3026,13 @@ test("sync apply with hook subset preserves previously synced hooks", () => {
     "--scope",
     "project",
     "--include",
-    "hooks:Notification,hooks:PreToolUse,hooks:Stop",
+    "hooks:SessionStart,hooks:PreToolUse,hooks:Stop",
     "--apply",
   ]);
 
   writeJson(join(fixture.project, ".claude/settings.json"), {
     hooks: {
-      Notification: [{ hooks: [{ type: "command", command: "echo notify" }] }],
+      SessionStart: [{ hooks: [{ type: "command", command: "echo notify" }] }],
       PreToolUse: [{ matcher: "Bash", hooks: [{ type: "command", command: "echo pre" }] }],
       Stop: [{ hooks: [{ type: "command", command: "echo stop" }] }],
       UserPromptSubmit: [{ hooks: [{ type: "command", command: "echo ups" }] }],
@@ -3044,7 +3044,7 @@ test("sync apply with hook subset preserves previously synced hooks", () => {
 
   assert.match(config, /\[features\]/);
   assert.match(config, /hooks = true/);
-  assert.match(config, /\[\[hooks\.Notification\]\]/);
+  assert.match(config, /\[\[hooks\.SessionStart\]\]/);
   assert.match(config, /\[\[hooks\.PreToolUse\]\]/);
   assert.match(config, /\[\[hooks\.Stop\]\]/);
   assert.match(config, /\[\[hooks\.UserPromptSubmit\]\]/);
@@ -3058,7 +3058,7 @@ test("sync apply with hook subset preserves previously synced hooks", () => {
   assert.ok(beginIndex !== -1, "managed native-hooks block should be present");
   assert.ok(endIndex > beginIndex, "managed native-hooks block should close after begin marker");
   const managedBlock = config.slice(beginIndex, endIndex);
-  assert.match(managedBlock, /\[\[hooks\.Notification\]\]/);
+  assert.match(managedBlock, /\[\[hooks\.SessionStart\]\]/);
   assert.match(managedBlock, /\[\[hooks\.PreToolUse\]\]/);
   assert.match(managedBlock, /\[\[hooks\.Stop\]\]/);
   assert.match(managedBlock, /\[\[hooks\.UserPromptSubmit\]\]/);
